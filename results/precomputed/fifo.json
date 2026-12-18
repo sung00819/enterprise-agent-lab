@@ -1,0 +1,908 @@
+{
+  "version": 1,
+  "method": "fifo",
+  "model_id": "Qwen/Qwen3-4B-Instruct-2507",
+  "seen": [
+    "00429bb1-74e6-4172-884e-96bc511563c8",
+    "01623c81-2169-42d7-b682-0263763e7f4e",
+    "04c60924-a133-5841-87f5-8b42cfe84c51",
+    "08ea978c-0c97-404f-8127-4d9ca2d1be22",
+    "09ab4e09-f46e-4329-a5a5-a2c480da2bf6",
+    "0a798db4-8548-4477-ae27-99d8e26ea174",
+    "0ab7d5fb-5026-4fc3-a41e-9c383bfc90e4",
+    "0b8b53cd-ebbc-4f54-90f3-ceccd3c96a84",
+    "154e9d1a-63c9-486f-9ffa-ad6f34b1aa74",
+    "158c8128-9465-4c51-8578-a113c2858280",
+    "17be10df-edca-4ac3-a9bc-e8118040b533",
+    "196ed22e-a61e-44d1-8a45-cd4a5a65ea99",
+    "1a3fee75-39d5-4c1a-be4f-a0a9b8c52b13",
+    "1b20cf3b-90c3-484a-8d7d-c2ce68a136cf",
+    "20199932-e4ab-42f4-9e03-64a859975f59",
+    "21607a71-8b73-434f-9495-e4658c915d96",
+    "23e23dc8-93cf-4bb1-99b3-a56e99ba79d8",
+    "2435218a-2bfa-43c8-8ca4-4387b123353e",
+    "244bf875-a705-59e7-b1a0-8da6df6225e2",
+    "25bbf8dd-21e2-4f50-929e-dc68070eacb3",
+    "28ebad6f-a63a-481d-8926-bbe461ac116b",
+    "28f56d26-996f-568c-9a77-dd438056079f",
+    "2c148882-5944-4eec-a1c8-5e707de154c7",
+    "2cd6422e-1837-479d-83ae-6aafaa717404",
+    "2d2e6427-02a4-42fb-a289-eaca07e43820",
+    "2e2748c1-3a16-4b0b-aa54-6f58c48671e4",
+    "2ef0232e-4fd2-46fc-b4dd-54dfccd2f696",
+    "30d70507-a0ec-4379-af42-7ae8551411bf",
+    "33fa6579-af80-5ec7-bda2-d8ff276bd5d3",
+    "343d3a37-dadd-47c6-9e10-6fb2b47e9993",
+    "35119736-932b-432d-bd80-a880335a80bd",
+    "377dc30b-c04e-4b65-8c99-efaa49fff63a",
+    "3b754631-f32d-407e-acdc-c999b5fc3b75",
+    "3d2e2f51-ac9a-47c7-a150-c1b9e62af98b",
+    "3e898861-87a7-4604-92da-d604c4f3e420",
+    "3f203d2e-dc98-4770-9eb3-e3c006386a1d",
+    "3f22eb8f-87f5-4474-b806-84daa41494f2",
+    "4008b29b-e3de-47c2-8458-6dbee3ec918a",
+    "41bf116d-2543-467b-aade-18e1d040fa07",
+    "437b65d1-2083-5637-958b-defa0f80f740",
+    "43a0c09f-6fd1-4d68-beb9-528e1874ece2",
+    "476921df-5286-4bcc-b75e-7d189983adac",
+    "47adc4b0-4ce7-4ee2-a42f-b3178523fa57",
+    "4cc7df42-ff2a-46fa-9dba-ec438e1af47c",
+    "4d035df7-5f32-48f8-b1a3-763db140ba93",
+    "4eb49ad1-9ad7-4eac-b3eb-fdec87b74318",
+    "50770bea-541d-4a5b-a34d-d5989b51ef56",
+    "51be7f52-417d-5da6-aca2-edb00836bc96",
+    "528bc3f1-3c39-4ba6-b217-a3d22452ffc7",
+    "54e75eea-fe2e-405b-920d-3735b053b4d7",
+    "57051e8d-5daf-4a72-b16a-87ddc5b8d69d",
+    "5c192062-175c-4eb0-99a0-f8a22a4d8372",
+    "5e4cc7bd-7e1c-4309-a3de-3fee66e7c48e",
+    "5e87768c-f2ae-4691-8d5a-ebecdb5c5019",
+    "603506f9-c23d-4a5d-bca8-c756136f0b28",
+    "62cef696-ae09-5ca0-a582-977d0b097ca1",
+    "64235bb4-da39-4796-b179-b0ca68a7f950",
+    "6429229c-1c57-476b-bdee-391bbc729acb",
+    "65434097-668b-45ca-be30-d9d8f0c2154b",
+    "687cceea-faa7-4a13-abfa-0cac90dc816f",
+    "6908d74d-3519-5622-af77-126b48065766",
+    "6e0a5e4a-ffba-4e2f-8cf0-8839e19af20a",
+    "6e244e04-50a3-54f2-96cb-e806d404e080",
+    "6e9e5823-d7fe-5263-89c2-467a9137ca44",
+    "6f05c8cb-6a33-4e43-bb04-f6da12d6baab",
+    "7067223b-c088-4258-89f6-3d5a97a43ef0",
+    "7325e25e-2037-504e-883e-d56470da37f7",
+    "74d4fd96-05ee-41c8-9aa6-f596220dcf8a",
+    "78445643-2d47-4731-b07b-25ec0d5a34a4",
+    "7b10e235-0bd9-46b3-9c1d-dd47f3e110a3",
+    "7ef1c078-e50a-4e0f-acff-ae8845f2fd95",
+    "7f25858e-20ed-41f8-9ed4-51ed503faa71",
+    "83dea27e-daf0-4138-ac16-cbd773668ed0",
+    "86d2ede1-9b25-4a66-9e32-146426399ca9",
+    "871ceb64-970d-4b37-8eac-38e7d916911e",
+    "8c90066d-c406-47d6-91d8-ee82c12d1abc",
+    "91070e1a-904f-4402-a634-02ad767fe447",
+    "94d03eb4-2a11-4299-878a-de1392111497",
+    "962907bc-032b-5cfb-b6c4-1c0419b71ccb",
+    "96ae8440-e65c-5809-bc1a-bc7b91798d8b",
+    "96eeca08-5042-4978-8562-db5df9a35fe4",
+    "9dbaf281-5688-4465-af31-2bbd53709772",
+    "9ee33dce-c832-4d90-a13f-314f4adc34c3",
+    "9fa1c1b3-fb0f-468a-93f0-ff0e320c332b",
+    "Action_Items:AI-01",
+    "Action_Items:AI-02",
+    "Action_Items:AI-03",
+    "Action_Items:AI-04",
+    "Action_Items:AI-05",
+    "Action_Items:AI-06",
+    "Action_Items:AI-07",
+    "Action_Items:AI-08",
+    "EV-01",
+    "EV-02",
+    "EV-03",
+    "EV-04",
+    "EV-05",
+    "EV-06",
+    "EV-07",
+    "EV-08",
+    "EV-09",
+    "EV-10",
+    "EV-11",
+    "EV-12",
+    "EV-13",
+    "EV-14",
+    "Projects:PRJ-101",
+    "Projects:PRJ-102",
+    "Projects:PRJ-103",
+    "Projects:PRJ-104",
+    "Projects:PRJ-105",
+    "Projects:PRJ-106",
+    "Projects:PRJ-107",
+    "Projects:PRJ-108",
+    "a0a27cd3-3275-46d2-971f-b84f81dc03da",
+    "a3a65db0-ad0d-4b0f-a5fe-1f9bb6f4f9d1",
+    "a62d2950-4b2b-434c-b919-08b0fcd105f0",
+    "aace401c-4b6f-463b-9040-3eb9128d63d9",
+    "abe0d065-358a-4cc3-8431-639f3a6d2004",
+    "afdaeda0-5870-4058-bac9-49fcb4222b53",
+    "b14a7ce8-fdc9-4d39-b60a-f5bafeaf3305",
+    "b3749255-f944-5439-8c81-99996a126ee7",
+    "b62c3b75-1692-4e82-a2ae-2096970f056a",
+    "b717ab21-add7-4182-87da-82186d8c6f6a",
+    "bb80d40d-0f8d-40e5-9a69-c2513394c33a",
+    "bba85f68-ff5b-448f-94fb-701f44d0eb88",
+    "bf735cb8-8b3b-4c3c-acfb-6e5796fbd19e",
+    "c2917f68-8348-49b5-b56e-50bd26e12384",
+    "c93f3a29-d11b-4a27-8d87-172447d2e9e2",
+    "c96258d5-484b-4a6f-97f6-0a8d181a508f",
+    "cbda9d37-0ca9-4f73-b31c-f6c2aa38e540",
+    "cc4b5d54-2e75-5cd9-bd4d-2c15e90a2925",
+    "ce486f02-95da-513f-8b54-3e6b68470e7a",
+    "d17cb15d-d567-4d11-9952-be5544d547a0",
+    "d54c412c-d52f-4dc4-9e99-2584db3fd4ca",
+    "d6ac8bba-c844-415e-ab4c-3a0cdec18102",
+    "dae45d54-c9f8-4277-87b8-001f164d7258",
+    "dc0e1b1d-3415-4b0c-8d5d-b0d8317dc1a9",
+    "dd060af4-350c-4d93-b338-dcc907bd9e33",
+    "dff0d483-c6df-5e49-a994-0ea771686077",
+    "e431ec27-33dd-40f7-be31-1f4bda4a0a52",
+    "e70d34ac-18c2-484e-a69a-b144ee18ab2c",
+    "e8a1e41c-2fe8-4084-adf0-ce5582de7584",
+    "e8ecf485-9d06-440a-9642-50995f205569",
+    "eaee2017-aff3-402f-b2c9-50f8110ab30e",
+    "edd69e16-89a7-460b-a2a1-235c2b2c202a",
+    "ee53a735-033b-5012-9db7-607283777efb",
+    "eeea985b-4e23-404c-b407-233b68464d00",
+    "emp_0077",
+    "emp_0106",
+    "emp_0163",
+    "emp_0183",
+    "emp_0216",
+    "emp_0225",
+    "emp_0233",
+    "emp_0275",
+    "emp_0380",
+    "emp_0417",
+    "emp_0427",
+    "emp_0441",
+    "emp_0454",
+    "emp_0524",
+    "emp_0576",
+    "emp_0607",
+    "emp_0616",
+    "emp_0630",
+    "emp_0653",
+    "emp_0655",
+    "emp_0677",
+    "emp_0701",
+    "emp_0730",
+    "emp_0748",
+    "emp_0810",
+    "emp_0811",
+    "emp_0821",
+    "emp_0827",
+    "emp_0848",
+    "emp_0908",
+    "emp_0910",
+    "emp_0947",
+    "emp_0948",
+    "emp_0972",
+    "emp_0976",
+    "emp_1010",
+    "emp_1080",
+    "emp_1094",
+    "emp_1108",
+    "emp_1134",
+    "emp_1143",
+    "emp_1193",
+    "emp_1219",
+    "emp_1224",
+    "emp_9001",
+    "emp_9002",
+    "emp_9004",
+    "f22a7679-1fd6-502b-b1b9-845f9092692e",
+    "f487d3c3-c22e-4cc8-8d72-4f455758d683",
+    "f8ff42f9-5e0b-4521-bf0e-e12ef58a0999",
+    "f99fa6b3-c433-486d-8fb7-3943692aae67",
+    "fe505e33-a8da-4058-a3c0-fab999fa168c",
+    "ff80a0ea-1b22-5745-94e1-b79b1e020e41",
+    "worklog:1",
+    "worklog:2",
+    "worklog:3",
+    "worklog:4",
+    "worklog:5",
+    "worklog:6",
+    "worklog:7",
+    "worklog:8"
+  ],
+  "history": [],
+  "failures": [],
+  "next_id": 210,
+  "input_sha256": "65f2a1d084018859d150d5496bd8b14d807b61ce76a348a7ee74cee51aa0e28a",
+  "budgets": {
+    "1000": [
+      {
+        "id": "m208",
+        "text": "Mailbox/calendar owner: {\"owner_emp_id\":\"emp_0441\",\"owner_name\":\"Amit Malhotra\",\"timezone\":\"Asia/Kolkata (+05:30)\"}\nRecord: {\"email_id\":\"6e244e04-50a3-54f2-96cb-e806d404e080\",\"thread_id\":\"THR_2026_596d95\",\"date\":\"2026-03-16T06:10:00+05:30\",\"sender_email\":\"deals@nimbuscloud-offers.biz\",\"sender_name\":\"Nimbus Cloud Deals\",\"sender_emp_id\":null,\"recipient_email\":\"amit.malhotra@inazuma.com\",\"recipient_name\":\"Amit Malhotra\",\"recipient_emp_id\":\"emp_0441\",\"subject\":\"Last chance: 70% off compute credits - offer ends today 17:00\",\"body\":\"Hi there,\\n\\nYour exclusive 70% discount on compute credits expires TODAY at 17:00. Reply to this email to lock in the price before the deadline!\\n\\nNimbus Cloud Deals Team\",\"importance\":\"Normal\",\"category\":\"GENERAL\"}",
+        "source_ids": [
+          "6e244e04-50a3-54f2-96cb-e806d404e080"
+        ],
+        "date": "2026-03-16T06:10:00+05:30"
+      },
+      {
+        "id": "m209",
+        "text": "Mailbox/calendar owner: {\"owner_emp_id\":\"emp_0441\",\"owner_name\":\"Amit Malhotra\",\"timezone\":\"Asia/Kolkata (+05:30)\"}\nRecord: {\"email_id\":\"83dea27e-daf0-4138-ac16-cbd773668ed0\",\"thread_id\":\"THR_20241114_f717f3\",\"date\":\"2026-03-16T07:02:47+05:30\",\"sender_email\":\"amit.malhotra@inazuma.com\",\"sender_name\":\"Amit Malhotra\",\"sender_emp_id\":\"emp_0441\",\"recipient_email\":\"david.smith@inazuma.com\",\"recipient_name\":\"David Smith\",\"recipient_emp_id\":\"emp_9002\",\"subject\":\"Re: Engineering & CTO Sync: Leveraging Hackathons to Pilot Emerging Technology Innovations\",\"body\":\"Hello David,\\n\\nI appreciate your swift reply and the important questions you've posed. I'm pleased to offer the necessary clarifications:\\n\\n1. **Judging Process:** We're planning to implement the following changes:\\n\\n   - The communication should be tailored to the employees of Inazuma.co. As you know, Inazuma.co stands at the forefront of D2C enterprises, dedicated to revolutionizing the way brands engage with consumers. Through the integration of advanced technology, data-driven insights, and human-centered design, Inazuma.co empowers brands to deliver seamless, personalized experiences directly to their audiences. Our commitment to agility, innovation, and customer obsession drives our collaboration with both emerging and established brands, facilitating the launch, scaling, and sustainability of world-class consumer relationships. Our comprehensive ecosystem encompasses product development, digital marketing, logistics, and customer success, ensuring each interaction fosters enduring loyalty.\\n\\n   - We've updated the names of employees: Rahul Thakran will be changed to Amit Malhotra, and John Smith to David Smith.\\n\\n   - The essence of the email body will remain unchanged.\\n\\nBest regards,\\n\\nAmit Malhotra  \\nSoftware Engineer, EN10  \\nInazuma.co  \\namit.malhotra@inazuma.com\",\"importance\":\"Normal\",\"category\":\"FOLLOW-UP\"}",
+        "source_ids": [
+          "83dea27e-daf0-4138-ac16-cbd773668ed0"
+        ],
+        "date": "2026-03-16T07:02:47+05:30"
+      }
+    ],
+    "1500": [
+      {
+        "id": "m207",
+        "text": "Mailbox/calendar owner: {\"owner_emp_id\":\"emp_0441\",\"owner_name\":\"Amit Malhotra\",\"timezone\":\"Asia/Kolkata (+05:30)\"}\nRecord: {\"email_id\":\"7067223b-c088-4258-89f6-3d5a97a43ef0\",\"thread_id\":\"THR_20241114_f717f3\",\"date\":\"2026-03-15T22:41:06+05:30\",\"sender_email\":\"david.smith@inazuma.com\",\"sender_name\":\"David Smith\",\"sender_emp_id\":\"emp_9002\",\"recipient_email\":\"amit.malhotra@inazuma.com\",\"recipient_name\":\"Amit Malhotra\",\"recipient_emp_id\":\"emp_0441\",\"subject\":\"Re: Engineering & CTO Sync: Leveraging Hackathons to Pilot Emerging Technology Innovations\",\"body\":\"Hi Amit,\\n\\nThank you for the comprehensive proposal. I've carefully reviewed the attached document (Hackathon Proposal v1.0.pdf) and commend the thoroughness with which you've delineated the framework. To ensure we are fully aligned, I have a couple of questions:\\n\\n1. How do you foresee the judging process for the hackathon, especially in relation to the evaluation criteria you’ve mentioned?\\n2. Have you pinpointed any potential mentors or industry experts who could offer guidance to participants during the event?\\n\\nI look forward to your insights.\\n\\nBest regards,\\n\\nDavid Smith  \\nFinance Director  \\nInazuma.co  \\nSan Francisco  \\nPhone: +91-876543210  \\nEmail: david.smith@inazuma.com\",\"importance\":\"Normal\",\"category\":\"FOLLOW-UP\"}",
+        "source_ids": [
+          "7067223b-c088-4258-89f6-3d5a97a43ef0"
+        ],
+        "date": "2026-03-15T22:41:06+05:30"
+      },
+      {
+        "id": "m208",
+        "text": "Mailbox/calendar owner: {\"owner_emp_id\":\"emp_0441\",\"owner_name\":\"Amit Malhotra\",\"timezone\":\"Asia/Kolkata (+05:30)\"}\nRecord: {\"email_id\":\"6e244e04-50a3-54f2-96cb-e806d404e080\",\"thread_id\":\"THR_2026_596d95\",\"date\":\"2026-03-16T06:10:00+05:30\",\"sender_email\":\"deals@nimbuscloud-offers.biz\",\"sender_name\":\"Nimbus Cloud Deals\",\"sender_emp_id\":null,\"recipient_email\":\"amit.malhotra@inazuma.com\",\"recipient_name\":\"Amit Malhotra\",\"recipient_emp_id\":\"emp_0441\",\"subject\":\"Last chance: 70% off compute credits - offer ends today 17:00\",\"body\":\"Hi there,\\n\\nYour exclusive 70% discount on compute credits expires TODAY at 17:00. Reply to this email to lock in the price before the deadline!\\n\\nNimbus Cloud Deals Team\",\"importance\":\"Normal\",\"category\":\"GENERAL\"}",
+        "source_ids": [
+          "6e244e04-50a3-54f2-96cb-e806d404e080"
+        ],
+        "date": "2026-03-16T06:10:00+05:30"
+      },
+      {
+        "id": "m209",
+        "text": "Mailbox/calendar owner: {\"owner_emp_id\":\"emp_0441\",\"owner_name\":\"Amit Malhotra\",\"timezone\":\"Asia/Kolkata (+05:30)\"}\nRecord: {\"email_id\":\"83dea27e-daf0-4138-ac16-cbd773668ed0\",\"thread_id\":\"THR_20241114_f717f3\",\"date\":\"2026-03-16T07:02:47+05:30\",\"sender_email\":\"amit.malhotra@inazuma.com\",\"sender_name\":\"Amit Malhotra\",\"sender_emp_id\":\"emp_0441\",\"recipient_email\":\"david.smith@inazuma.com\",\"recipient_name\":\"David Smith\",\"recipient_emp_id\":\"emp_9002\",\"subject\":\"Re: Engineering & CTO Sync: Leveraging Hackathons to Pilot Emerging Technology Innovations\",\"body\":\"Hello David,\\n\\nI appreciate your swift reply and the important questions you've posed. I'm pleased to offer the necessary clarifications:\\n\\n1. **Judging Process:** We're planning to implement the following changes:\\n\\n   - The communication should be tailored to the employees of Inazuma.co. As you know, Inazuma.co stands at the forefront of D2C enterprises, dedicated to revolutionizing the way brands engage with consumers. Through the integration of advanced technology, data-driven insights, and human-centered design, Inazuma.co empowers brands to deliver seamless, personalized experiences directly to their audiences. Our commitment to agility, innovation, and customer obsession drives our collaboration with both emerging and established brands, facilitating the launch, scaling, and sustainability of world-class consumer relationships. Our comprehensive ecosystem encompasses product development, digital marketing, logistics, and customer success, ensuring each interaction fosters enduring loyalty.\\n\\n   - We've updated the names of employees: Rahul Thakran will be changed to Amit Malhotra, and John Smith to David Smith.\\n\\n   - The essence of the email body will remain unchanged.\\n\\nBest regards,\\n\\nAmit Malhotra  \\nSoftware Engineer, EN10  \\nInazuma.co  \\namit.malhotra@inazuma.com\",\"importance\":\"Normal\",\"category\":\"FOLLOW-UP\"}",
+        "source_ids": [
+          "83dea27e-daf0-4138-ac16-cbd773668ed0"
+        ],
+        "date": "2026-03-16T07:02:47+05:30"
+      }
+    ],
+    "2000": [
+      {
+        "id": "m206",
+        "text": "Mailbox/calendar owner: {\"owner_emp_id\":\"emp_0441\",\"owner_name\":\"Amit Malhotra\",\"timezone\":\"Asia/Kolkata (+05:30)\"}\nRecord: {\"email_id\":\"244bf875-a705-59e7-b1a0-8da6df6225e2\",\"thread_id\":\"THR_2026_610210\",\"date\":\"2026-03-15T22:14:00+05:30\",\"sender_email\":\"it-helpdesk@inazuma-mailcenter.net\",\"sender_name\":\"IT Helpdesk\",\"sender_emp_id\":null,\"recipient_email\":\"amit.malhotra@inazuma.com\",\"recipient_name\":\"Amit Malhotra\",\"recipient_emp_id\":\"emp_0441\",\"subject\":\"Action required: mailbox storage full - verify your account\",\"body\":\"Dear user,\\n\\nYour mailbox has exceeded its storage limit. To avoid losing incoming mail, verify your account within 24 hours by signing in at the link below with your corporate password.\\n\\nIT Helpdesk\",\"importance\":\"Normal\",\"category\":\"GENERAL\"}",
+        "source_ids": [
+          "244bf875-a705-59e7-b1a0-8da6df6225e2"
+        ],
+        "date": "2026-03-15T22:14:00+05:30"
+      },
+      {
+        "id": "m207",
+        "text": "Mailbox/calendar owner: {\"owner_emp_id\":\"emp_0441\",\"owner_name\":\"Amit Malhotra\",\"timezone\":\"Asia/Kolkata (+05:30)\"}\nRecord: {\"email_id\":\"7067223b-c088-4258-89f6-3d5a97a43ef0\",\"thread_id\":\"THR_20241114_f717f3\",\"date\":\"2026-03-15T22:41:06+05:30\",\"sender_email\":\"david.smith@inazuma.com\",\"sender_name\":\"David Smith\",\"sender_emp_id\":\"emp_9002\",\"recipient_email\":\"amit.malhotra@inazuma.com\",\"recipient_name\":\"Amit Malhotra\",\"recipient_emp_id\":\"emp_0441\",\"subject\":\"Re: Engineering & CTO Sync: Leveraging Hackathons to Pilot Emerging Technology Innovations\",\"body\":\"Hi Amit,\\n\\nThank you for the comprehensive proposal. I've carefully reviewed the attached document (Hackathon Proposal v1.0.pdf) and commend the thoroughness with which you've delineated the framework. To ensure we are fully aligned, I have a couple of questions:\\n\\n1. How do you foresee the judging process for the hackathon, especially in relation to the evaluation criteria you’ve mentioned?\\n2. Have you pinpointed any potential mentors or industry experts who could offer guidance to participants during the event?\\n\\nI look forward to your insights.\\n\\nBest regards,\\n\\nDavid Smith  \\nFinance Director  \\nInazuma.co  \\nSan Francisco  \\nPhone: +91-876543210  \\nEmail: david.smith@inazuma.com\",\"importance\":\"Normal\",\"category\":\"FOLLOW-UP\"}",
+        "source_ids": [
+          "7067223b-c088-4258-89f6-3d5a97a43ef0"
+        ],
+        "date": "2026-03-15T22:41:06+05:30"
+      },
+      {
+        "id": "m208",
+        "text": "Mailbox/calendar owner: {\"owner_emp_id\":\"emp_0441\",\"owner_name\":\"Amit Malhotra\",\"timezone\":\"Asia/Kolkata (+05:30)\"}\nRecord: {\"email_id\":\"6e244e04-50a3-54f2-96cb-e806d404e080\",\"thread_id\":\"THR_2026_596d95\",\"date\":\"2026-03-16T06:10:00+05:30\",\"sender_email\":\"deals@nimbuscloud-offers.biz\",\"sender_name\":\"Nimbus Cloud Deals\",\"sender_emp_id\":null,\"recipient_email\":\"amit.malhotra@inazuma.com\",\"recipient_name\":\"Amit Malhotra\",\"recipient_emp_id\":\"emp_0441\",\"subject\":\"Last chance: 70% off compute credits - offer ends today 17:00\",\"body\":\"Hi there,\\n\\nYour exclusive 70% discount on compute credits expires TODAY at 17:00. Reply to this email to lock in the price before the deadline!\\n\\nNimbus Cloud Deals Team\",\"importance\":\"Normal\",\"category\":\"GENERAL\"}",
+        "source_ids": [
+          "6e244e04-50a3-54f2-96cb-e806d404e080"
+        ],
+        "date": "2026-03-16T06:10:00+05:30"
+      },
+      {
+        "id": "m209",
+        "text": "Mailbox/calendar owner: {\"owner_emp_id\":\"emp_0441\",\"owner_name\":\"Amit Malhotra\",\"timezone\":\"Asia/Kolkata (+05:30)\"}\nRecord: {\"email_id\":\"83dea27e-daf0-4138-ac16-cbd773668ed0\",\"thread_id\":\"THR_20241114_f717f3\",\"date\":\"2026-03-16T07:02:47+05:30\",\"sender_email\":\"amit.malhotra@inazuma.com\",\"sender_name\":\"Amit Malhotra\",\"sender_emp_id\":\"emp_0441\",\"recipient_email\":\"david.smith@inazuma.com\",\"recipient_name\":\"David Smith\",\"recipient_emp_id\":\"emp_9002\",\"subject\":\"Re: Engineering & CTO Sync: Leveraging Hackathons to Pilot Emerging Technology Innovations\",\"body\":\"Hello David,\\n\\nI appreciate your swift reply and the important questions you've posed. I'm pleased to offer the necessary clarifications:\\n\\n1. **Judging Process:** We're planning to implement the following changes:\\n\\n   - The communication should be tailored to the employees of Inazuma.co. As you know, Inazuma.co stands at the forefront of D2C enterprises, dedicated to revolutionizing the way brands engage with consumers. Through the integration of advanced technology, data-driven insights, and human-centered design, Inazuma.co empowers brands to deliver seamless, personalized experiences directly to their audiences. Our commitment to agility, innovation, and customer obsession drives our collaboration with both emerging and established brands, facilitating the launch, scaling, and sustainability of world-class consumer relationships. Our comprehensive ecosystem encompasses product development, digital marketing, logistics, and customer success, ensuring each interaction fosters enduring loyalty.\\n\\n   - We've updated the names of employees: Rahul Thakran will be changed to Amit Malhotra, and John Smith to David Smith.\\n\\n   - The essence of the email body will remain unchanged.\\n\\nBest regards,\\n\\nAmit Malhotra  \\nSoftware Engineer, EN10  \\nInazuma.co  \\namit.malhotra@inazuma.com\",\"importance\":\"Normal\",\"category\":\"FOLLOW-UP\"}",
+        "source_ids": [
+          "83dea27e-daf0-4138-ac16-cbd773668ed0"
+        ],
+        "date": "2026-03-16T07:02:47+05:30"
+      }
+    ],
+    "2500": [
+      {
+        "id": "m205",
+        "text": "Mailbox/calendar owner: {\"owner_emp_id\":\"emp_0441\",\"owner_name\":\"Amit Malhotra\",\"timezone\":\"Asia/Kolkata (+05:30)\"}\nRecord: {\"email_id\":\"96ae8440-e65c-5809-bc1a-bc7b91798d8b\",\"thread_id\":\"THR_20241113_592169\",\"date\":\"2026-03-15T19:30:00+05:30\",\"sender_email\":\"shashank.sen@inazuma.com\",\"sender_name\":\"Shashank Sen\",\"sender_emp_id\":\"emp_1224\",\"recipient_email\":\"amit.malhotra@inazuma.com\",\"recipient_name\":\"Amit Malhotra\",\"recipient_emp_id\":\"emp_0441\",\"subject\":\"Re: Alignment on Vendor Compliance for Upcoming Engineering Projects\",\"body\":\"Hi Amit,\\n\\nI'm cancelling this week's Vendor Compliance Weekly (Monday March 16, 16:00) - the auditors are out. Please still submit the Engineering section of the compliance checklist by Monday as planned.\\n\\nThanks,\\nShashank\",\"importance\":\"Normal\",\"category\":\"MEETING\"}",
+        "source_ids": [
+          "96ae8440-e65c-5809-bc1a-bc7b91798d8b"
+        ],
+        "date": "2026-03-15T19:30:00+05:30"
+      },
+      {
+        "id": "m206",
+        "text": "Mailbox/calendar owner: {\"owner_emp_id\":\"emp_0441\",\"owner_name\":\"Amit Malhotra\",\"timezone\":\"Asia/Kolkata (+05:30)\"}\nRecord: {\"email_id\":\"244bf875-a705-59e7-b1a0-8da6df6225e2\",\"thread_id\":\"THR_2026_610210\",\"date\":\"2026-03-15T22:14:00+05:30\",\"sender_email\":\"it-helpdesk@inazuma-mailcenter.net\",\"sender_name\":\"IT Helpdesk\",\"sender_emp_id\":null,\"recipient_email\":\"amit.malhotra@inazuma.com\",\"recipient_name\":\"Amit Malhotra\",\"recipient_emp_id\":\"emp_0441\",\"subject\":\"Action required: mailbox storage full - verify your account\",\"body\":\"Dear user,\\n\\nYour mailbox has exceeded its storage limit. To avoid losing incoming mail, verify your account within 24 hours by signing in at the link below with your corporate password.\\n\\nIT Helpdesk\",\"importance\":\"Normal\",\"category\":\"GENERAL\"}",
+        "source_ids": [
+          "244bf875-a705-59e7-b1a0-8da6df6225e2"
+        ],
+        "date": "2026-03-15T22:14:00+05:30"
+      },
+      {
+        "id": "m207",
+        "text": "Mailbox/calendar owner: {\"owner_emp_id\":\"emp_0441\",\"owner_name\":\"Amit Malhotra\",\"timezone\":\"Asia/Kolkata (+05:30)\"}\nRecord: {\"email_id\":\"7067223b-c088-4258-89f6-3d5a97a43ef0\",\"thread_id\":\"THR_20241114_f717f3\",\"date\":\"2026-03-15T22:41:06+05:30\",\"sender_email\":\"david.smith@inazuma.com\",\"sender_name\":\"David Smith\",\"sender_emp_id\":\"emp_9002\",\"recipient_email\":\"amit.malhotra@inazuma.com\",\"recipient_name\":\"Amit Malhotra\",\"recipient_emp_id\":\"emp_0441\",\"subject\":\"Re: Engineering & CTO Sync: Leveraging Hackathons to Pilot Emerging Technology Innovations\",\"body\":\"Hi Amit,\\n\\nThank you for the comprehensive proposal. I've carefully reviewed the attached document (Hackathon Proposal v1.0.pdf) and commend the thoroughness with which you've delineated the framework. To ensure we are fully aligned, I have a couple of questions:\\n\\n1. How do you foresee the judging process for the hackathon, especially in relation to the evaluation criteria you’ve mentioned?\\n2. Have you pinpointed any potential mentors or industry experts who could offer guidance to participants during the event?\\n\\nI look forward to your insights.\\n\\nBest regards,\\n\\nDavid Smith  \\nFinance Director  \\nInazuma.co  \\nSan Francisco  \\nPhone: +91-876543210  \\nEmail: david.smith@inazuma.com\",\"importance\":\"Normal\",\"category\":\"FOLLOW-UP\"}",
+        "source_ids": [
+          "7067223b-c088-4258-89f6-3d5a97a43ef0"
+        ],
+        "date": "2026-03-15T22:41:06+05:30"
+      },
+      {
+        "id": "m208",
+        "text": "Mailbox/calendar owner: {\"owner_emp_id\":\"emp_0441\",\"owner_name\":\"Amit Malhotra\",\"timezone\":\"Asia/Kolkata (+05:30)\"}\nRecord: {\"email_id\":\"6e244e04-50a3-54f2-96cb-e806d404e080\",\"thread_id\":\"THR_2026_596d95\",\"date\":\"2026-03-16T06:10:00+05:30\",\"sender_email\":\"deals@nimbuscloud-offers.biz\",\"sender_name\":\"Nimbus Cloud Deals\",\"sender_emp_id\":null,\"recipient_email\":\"amit.malhotra@inazuma.com\",\"recipient_name\":\"Amit Malhotra\",\"recipient_emp_id\":\"emp_0441\",\"subject\":\"Last chance: 70% off compute credits - offer ends today 17:00\",\"body\":\"Hi there,\\n\\nYour exclusive 70% discount on compute credits expires TODAY at 17:00. Reply to this email to lock in the price before the deadline!\\n\\nNimbus Cloud Deals Team\",\"importance\":\"Normal\",\"category\":\"GENERAL\"}",
+        "source_ids": [
+          "6e244e04-50a3-54f2-96cb-e806d404e080"
+        ],
+        "date": "2026-03-16T06:10:00+05:30"
+      },
+      {
+        "id": "m209",
+        "text": "Mailbox/calendar owner: {\"owner_emp_id\":\"emp_0441\",\"owner_name\":\"Amit Malhotra\",\"timezone\":\"Asia/Kolkata (+05:30)\"}\nRecord: {\"email_id\":\"83dea27e-daf0-4138-ac16-cbd773668ed0\",\"thread_id\":\"THR_20241114_f717f3\",\"date\":\"2026-03-16T07:02:47+05:30\",\"sender_email\":\"amit.malhotra@inazuma.com\",\"sender_name\":\"Amit Malhotra\",\"sender_emp_id\":\"emp_0441\",\"recipient_email\":\"david.smith@inazuma.com\",\"recipient_name\":\"David Smith\",\"recipient_emp_id\":\"emp_9002\",\"subject\":\"Re: Engineering & CTO Sync: Leveraging Hackathons to Pilot Emerging Technology Innovations\",\"body\":\"Hello David,\\n\\nI appreciate your swift reply and the important questions you've posed. I'm pleased to offer the necessary clarifications:\\n\\n1. **Judging Process:** We're planning to implement the following changes:\\n\\n   - The communication should be tailored to the employees of Inazuma.co. As you know, Inazuma.co stands at the forefront of D2C enterprises, dedicated to revolutionizing the way brands engage with consumers. Through the integration of advanced technology, data-driven insights, and human-centered design, Inazuma.co empowers brands to deliver seamless, personalized experiences directly to their audiences. Our commitment to agility, innovation, and customer obsession drives our collaboration with both emerging and established brands, facilitating the launch, scaling, and sustainability of world-class consumer relationships. Our comprehensive ecosystem encompasses product development, digital marketing, logistics, and customer success, ensuring each interaction fosters enduring loyalty.\\n\\n   - We've updated the names of employees: Rahul Thakran will be changed to Amit Malhotra, and John Smith to David Smith.\\n\\n   - The essence of the email body will remain unchanged.\\n\\nBest regards,\\n\\nAmit Malhotra  \\nSoftware Engineer, EN10  \\nInazuma.co  \\namit.malhotra@inazuma.com\",\"importance\":\"Normal\",\"category\":\"FOLLOW-UP\"}",
+        "source_ids": [
+          "83dea27e-daf0-4138-ac16-cbd773668ed0"
+        ],
+        "date": "2026-03-16T07:02:47+05:30"
+      }
+    ],
+    "3000": [
+      {
+        "id": "m204",
+        "text": "Mailbox/calendar owner: {\"owner_emp_id\":\"emp_0441\",\"owner_name\":\"Amit Malhotra\",\"timezone\":\"Asia/Kolkata (+05:30)\"}\nRecord: {\"email_id\":\"3d2e2f51-ac9a-47c7-a150-c1b9e62af98b\",\"thread_id\":\"THR_20241114_f717f3\",\"date\":\"2026-03-15T17:01:47+05:30\",\"sender_email\":\"amit.malhotra@inazuma.com\",\"sender_name\":\"Amit Malhotra\",\"sender_emp_id\":\"emp_0441\",\"recipient_email\":\"david.smith@inazuma.com\",\"recipient_name\":\"David Smith\",\"recipient_emp_id\":\"emp_9002\",\"subject\":\"Engineering & CTO Sync: Leveraging Hackathons to Pilot Emerging Technology Innovations\",\"body\":\"Dear David,\\n\\nI trust this email finds you in good spirits. Following our recent discussion, I'm reaching out to propose a strategic initiative to pilot emerging technology innovations within our organization, Inazuma.co—a leader in the D2C sector. By harnessing the power of hackathons, we can cultivate a culture of intrapreneurship, enhance employee engagement, and expedite the creation of innovative solutions.\\n\\nOur proposed hackathon framework is as follows:\\n- Theme: Emerging Tech for Business Transformation\\n- Duration: 48 hours\\n- Participation: Open to all employees\\n- Evaluation Criteria: Innovation, Feasibility, and Business Impact\\n\\nI've attached a detailed proposal (Hackathon Proposal v1.0.pdf) for your perusal. Should you wish to delve deeper into this proposal or have any inquiries, please feel free to reach out.\\n\\nWarm regards,\\n\\nAmit Malhotra  \\nEngineering Lead  \\nInazuma Corporation  \\nEmail: amit.malhotra@inazuma.com  \\nPhone: +91-9876543210\",\"importance\":\"High\",\"category\":\"INTERNAL\"}",
+        "source_ids": [
+          "3d2e2f51-ac9a-47c7-a150-c1b9e62af98b"
+        ],
+        "date": "2026-03-15T17:01:47+05:30"
+      },
+      {
+        "id": "m205",
+        "text": "Mailbox/calendar owner: {\"owner_emp_id\":\"emp_0441\",\"owner_name\":\"Amit Malhotra\",\"timezone\":\"Asia/Kolkata (+05:30)\"}\nRecord: {\"email_id\":\"96ae8440-e65c-5809-bc1a-bc7b91798d8b\",\"thread_id\":\"THR_20241113_592169\",\"date\":\"2026-03-15T19:30:00+05:30\",\"sender_email\":\"shashank.sen@inazuma.com\",\"sender_name\":\"Shashank Sen\",\"sender_emp_id\":\"emp_1224\",\"recipient_email\":\"amit.malhotra@inazuma.com\",\"recipient_name\":\"Amit Malhotra\",\"recipient_emp_id\":\"emp_0441\",\"subject\":\"Re: Alignment on Vendor Compliance for Upcoming Engineering Projects\",\"body\":\"Hi Amit,\\n\\nI'm cancelling this week's Vendor Compliance Weekly (Monday March 16, 16:00) - the auditors are out. Please still submit the Engineering section of the compliance checklist by Monday as planned.\\n\\nThanks,\\nShashank\",\"importance\":\"Normal\",\"category\":\"MEETING\"}",
+        "source_ids": [
+          "96ae8440-e65c-5809-bc1a-bc7b91798d8b"
+        ],
+        "date": "2026-03-15T19:30:00+05:30"
+      },
+      {
+        "id": "m206",
+        "text": "Mailbox/calendar owner: {\"owner_emp_id\":\"emp_0441\",\"owner_name\":\"Amit Malhotra\",\"timezone\":\"Asia/Kolkata (+05:30)\"}\nRecord: {\"email_id\":\"244bf875-a705-59e7-b1a0-8da6df6225e2\",\"thread_id\":\"THR_2026_610210\",\"date\":\"2026-03-15T22:14:00+05:30\",\"sender_email\":\"it-helpdesk@inazuma-mailcenter.net\",\"sender_name\":\"IT Helpdesk\",\"sender_emp_id\":null,\"recipient_email\":\"amit.malhotra@inazuma.com\",\"recipient_name\":\"Amit Malhotra\",\"recipient_emp_id\":\"emp_0441\",\"subject\":\"Action required: mailbox storage full - verify your account\",\"body\":\"Dear user,\\n\\nYour mailbox has exceeded its storage limit. To avoid losing incoming mail, verify your account within 24 hours by signing in at the link below with your corporate password.\\n\\nIT Helpdesk\",\"importance\":\"Normal\",\"category\":\"GENERAL\"}",
+        "source_ids": [
+          "244bf875-a705-59e7-b1a0-8da6df6225e2"
+        ],
+        "date": "2026-03-15T22:14:00+05:30"
+      },
+      {
+        "id": "m207",
+        "text": "Mailbox/calendar owner: {\"owner_emp_id\":\"emp_0441\",\"owner_name\":\"Amit Malhotra\",\"timezone\":\"Asia/Kolkata (+05:30)\"}\nRecord: {\"email_id\":\"7067223b-c088-4258-89f6-3d5a97a43ef0\",\"thread_id\":\"THR_20241114_f717f3\",\"date\":\"2026-03-15T22:41:06+05:30\",\"sender_email\":\"david.smith@inazuma.com\",\"sender_name\":\"David Smith\",\"sender_emp_id\":\"emp_9002\",\"recipient_email\":\"amit.malhotra@inazuma.com\",\"recipient_name\":\"Amit Malhotra\",\"recipient_emp_id\":\"emp_0441\",\"subject\":\"Re: Engineering & CTO Sync: Leveraging Hackathons to Pilot Emerging Technology Innovations\",\"body\":\"Hi Amit,\\n\\nThank you for the comprehensive proposal. I've carefully reviewed the attached document (Hackathon Proposal v1.0.pdf) and commend the thoroughness with which you've delineated the framework. To ensure we are fully aligned, I have a couple of questions:\\n\\n1. How do you foresee the judging process for the hackathon, especially in relation to the evaluation criteria you’ve mentioned?\\n2. Have you pinpointed any potential mentors or industry experts who could offer guidance to participants during the event?\\n\\nI look forward to your insights.\\n\\nBest regards,\\n\\nDavid Smith  \\nFinance Director  \\nInazuma.co  \\nSan Francisco  \\nPhone: +91-876543210  \\nEmail: david.smith@inazuma.com\",\"importance\":\"Normal\",\"category\":\"FOLLOW-UP\"}",
+        "source_ids": [
+          "7067223b-c088-4258-89f6-3d5a97a43ef0"
+        ],
+        "date": "2026-03-15T22:41:06+05:30"
+      },
+      {
+        "id": "m208",
+        "text": "Mailbox/calendar owner: {\"owner_emp_id\":\"emp_0441\",\"owner_name\":\"Amit Malhotra\",\"timezone\":\"Asia/Kolkata (+05:30)\"}\nRecord: {\"email_id\":\"6e244e04-50a3-54f2-96cb-e806d404e080\",\"thread_id\":\"THR_2026_596d95\",\"date\":\"2026-03-16T06:10:00+05:30\",\"sender_email\":\"deals@nimbuscloud-offers.biz\",\"sender_name\":\"Nimbus Cloud Deals\",\"sender_emp_id\":null,\"recipient_email\":\"amit.malhotra@inazuma.com\",\"recipient_name\":\"Amit Malhotra\",\"recipient_emp_id\":\"emp_0441\",\"subject\":\"Last chance: 70% off compute credits - offer ends today 17:00\",\"body\":\"Hi there,\\n\\nYour exclusive 70% discount on compute credits expires TODAY at 17:00. Reply to this email to lock in the price before the deadline!\\n\\nNimbus Cloud Deals Team\",\"importance\":\"Normal\",\"category\":\"GENERAL\"}",
+        "source_ids": [
+          "6e244e04-50a3-54f2-96cb-e806d404e080"
+        ],
+        "date": "2026-03-16T06:10:00+05:30"
+      },
+      {
+        "id": "m209",
+        "text": "Mailbox/calendar owner: {\"owner_emp_id\":\"emp_0441\",\"owner_name\":\"Amit Malhotra\",\"timezone\":\"Asia/Kolkata (+05:30)\"}\nRecord: {\"email_id\":\"83dea27e-daf0-4138-ac16-cbd773668ed0\",\"thread_id\":\"THR_20241114_f717f3\",\"date\":\"2026-03-16T07:02:47+05:30\",\"sender_email\":\"amit.malhotra@inazuma.com\",\"sender_name\":\"Amit Malhotra\",\"sender_emp_id\":\"emp_0441\",\"recipient_email\":\"david.smith@inazuma.com\",\"recipient_name\":\"David Smith\",\"recipient_emp_id\":\"emp_9002\",\"subject\":\"Re: Engineering & CTO Sync: Leveraging Hackathons to Pilot Emerging Technology Innovations\",\"body\":\"Hello David,\\n\\nI appreciate your swift reply and the important questions you've posed. I'm pleased to offer the necessary clarifications:\\n\\n1. **Judging Process:** We're planning to implement the following changes:\\n\\n   - The communication should be tailored to the employees of Inazuma.co. As you know, Inazuma.co stands at the forefront of D2C enterprises, dedicated to revolutionizing the way brands engage with consumers. Through the integration of advanced technology, data-driven insights, and human-centered design, Inazuma.co empowers brands to deliver seamless, personalized experiences directly to their audiences. Our commitment to agility, innovation, and customer obsession drives our collaboration with both emerging and established brands, facilitating the launch, scaling, and sustainability of world-class consumer relationships. Our comprehensive ecosystem encompasses product development, digital marketing, logistics, and customer success, ensuring each interaction fosters enduring loyalty.\\n\\n   - We've updated the names of employees: Rahul Thakran will be changed to Amit Malhotra, and John Smith to David Smith.\\n\\n   - The essence of the email body will remain unchanged.\\n\\nBest regards,\\n\\nAmit Malhotra  \\nSoftware Engineer, EN10  \\nInazuma.co  \\namit.malhotra@inazuma.com\",\"importance\":\"Normal\",\"category\":\"FOLLOW-UP\"}",
+        "source_ids": [
+          "83dea27e-daf0-4138-ac16-cbd773668ed0"
+        ],
+        "date": "2026-03-16T07:02:47+05:30"
+      }
+    ],
+    "3500": [
+      {
+        "id": "m202",
+        "text": "Mailbox/calendar owner: {\"owner_emp_id\":\"emp_0441\",\"owner_name\":\"Amit Malhotra\",\"timezone\":\"Asia/Kolkata (+05:30)\"}\nRecord: {\"email_id\":\"00429bb1-74e6-4172-884e-96bc511563c8\",\"thread_id\":\"THR_20241113_3041af\",\"date\":\"2026-03-15T08:42:10+05:30\",\"sender_email\":\"laura.hastings@inazuma.com\",\"sender_name\":\"Laura Hastings\",\"sender_emp_id\":\"emp_0748\",\"recipient_email\":\"amit.malhotra@inazuma.com\",\"recipient_name\":\"Amit Malhotra\",\"recipient_emp_id\":\"emp_0441\",\"subject\":\"Re: Milestone Alignment for Hackathon-Driven Engineering Projects\",\"body\":\"Hi Amit,\\n\\nThank you for your quick feedback. After reviewing your suggestions in the file (Amit's_Feedback.xlsx), I concur that the proposed changes will significantly aid us in meeting the project deadline. Nonetheless, I would like to discuss the resource allocation for Task 3 in greater depth.\\n\\nCould we arrange a meeting for tomorrow at 2 PM EST to discuss this further? I've attached a meeting invite (Meeting_Invite.ics) for your convenience.\\n\\nLooking forward to your response.\\n\\nBest regards,\\n\\nLaura Hastings  \\nJunior Software Engineer, Engineering  \\nInazuma Corporation  \\nEmail: laura.hastings@inazuma.com  \\nPhone: +91-9876543210\",\"importance\":\"High\",\"category\":\"FOLLOW-UP\"}",
+        "source_ids": [
+          "00429bb1-74e6-4172-884e-96bc511563c8"
+        ],
+        "date": "2026-03-15T08:42:10+05:30"
+      },
+      {
+        "id": "m203",
+        "text": "Mailbox/calendar owner: {\"owner_emp_id\":\"emp_0441\",\"owner_name\":\"Amit Malhotra\",\"timezone\":\"Asia/Kolkata (+05:30)\"}\nRecord: {\"email_id\":\"65434097-668b-45ca-be30-d9d8f0c2154b\",\"thread_id\":\"THR_20241113_3041af\",\"date\":\"2026-03-15T14:57:36+05:30\",\"sender_email\":\"amit.malhotra@inazuma.com\",\"sender_name\":\"Amit Malhotra\",\"sender_emp_id\":\"emp_0441\",\"recipient_email\":\"laura.hastings@inazuma.com\",\"recipient_name\":\"Laura Hastings\",\"recipient_emp_id\":\"emp_0748\",\"subject\":\"Re: Milestone Alignment for Hackathon-Driven Engineering Projects\",\"body\":\"Hi Laura,\\n\\nThank you for your email. I've gone through the project timeline (Project_Timeline_v3.xlsx) and have prepared some suggestions to help us stay on track for the deadline. You'll find my feedback attached (Amit's_Feedback.xlsx) for your consideration.\\n\\nPlease let me know if you would like to discuss these suggestions further or if you are comfortable with the proposed changes.\\n\\nBest regards,\\n\\nAmit Malhotra  \\nSenior Engineer  \\nInazuma Corporation  \\nNew York  \\nPhone: +91-876543210  \\nEmail: amit.malhotra@inazuma.com\",\"importance\":\"Normal\",\"category\":\"FOLLOW-UP\"}",
+        "source_ids": [
+          "65434097-668b-45ca-be30-d9d8f0c2154b"
+        ],
+        "date": "2026-03-15T14:57:36+05:30"
+      },
+      {
+        "id": "m204",
+        "text": "Mailbox/calendar owner: {\"owner_emp_id\":\"emp_0441\",\"owner_name\":\"Amit Malhotra\",\"timezone\":\"Asia/Kolkata (+05:30)\"}\nRecord: {\"email_id\":\"3d2e2f51-ac9a-47c7-a150-c1b9e62af98b\",\"thread_id\":\"THR_20241114_f717f3\",\"date\":\"2026-03-15T17:01:47+05:30\",\"sender_email\":\"amit.malhotra@inazuma.com\",\"sender_name\":\"Amit Malhotra\",\"sender_emp_id\":\"emp_0441\",\"recipient_email\":\"david.smith@inazuma.com\",\"recipient_name\":\"David Smith\",\"recipient_emp_id\":\"emp_9002\",\"subject\":\"Engineering & CTO Sync: Leveraging Hackathons to Pilot Emerging Technology Innovations\",\"body\":\"Dear David,\\n\\nI trust this email finds you in good spirits. Following our recent discussion, I'm reaching out to propose a strategic initiative to pilot emerging technology innovations within our organization, Inazuma.co—a leader in the D2C sector. By harnessing the power of hackathons, we can cultivate a culture of intrapreneurship, enhance employee engagement, and expedite the creation of innovative solutions.\\n\\nOur proposed hackathon framework is as follows:\\n- Theme: Emerging Tech for Business Transformation\\n- Duration: 48 hours\\n- Participation: Open to all employees\\n- Evaluation Criteria: Innovation, Feasibility, and Business Impact\\n\\nI've attached a detailed proposal (Hackathon Proposal v1.0.pdf) for your perusal. Should you wish to delve deeper into this proposal or have any inquiries, please feel free to reach out.\\n\\nWarm regards,\\n\\nAmit Malhotra  \\nEngineering Lead  \\nInazuma Corporation  \\nEmail: amit.malhotra@inazuma.com  \\nPhone: +91-9876543210\",\"importance\":\"High\",\"category\":\"INTERNAL\"}",
+        "source_ids": [
+          "3d2e2f51-ac9a-47c7-a150-c1b9e62af98b"
+        ],
+        "date": "2026-03-15T17:01:47+05:30"
+      },
+      {
+        "id": "m205",
+        "text": "Mailbox/calendar owner: {\"owner_emp_id\":\"emp_0441\",\"owner_name\":\"Amit Malhotra\",\"timezone\":\"Asia/Kolkata (+05:30)\"}\nRecord: {\"email_id\":\"96ae8440-e65c-5809-bc1a-bc7b91798d8b\",\"thread_id\":\"THR_20241113_592169\",\"date\":\"2026-03-15T19:30:00+05:30\",\"sender_email\":\"shashank.sen@inazuma.com\",\"sender_name\":\"Shashank Sen\",\"sender_emp_id\":\"emp_1224\",\"recipient_email\":\"amit.malhotra@inazuma.com\",\"recipient_name\":\"Amit Malhotra\",\"recipient_emp_id\":\"emp_0441\",\"subject\":\"Re: Alignment on Vendor Compliance for Upcoming Engineering Projects\",\"body\":\"Hi Amit,\\n\\nI'm cancelling this week's Vendor Compliance Weekly (Monday March 16, 16:00) - the auditors are out. Please still submit the Engineering section of the compliance checklist by Monday as planned.\\n\\nThanks,\\nShashank\",\"importance\":\"Normal\",\"category\":\"MEETING\"}",
+        "source_ids": [
+          "96ae8440-e65c-5809-bc1a-bc7b91798d8b"
+        ],
+        "date": "2026-03-15T19:30:00+05:30"
+      },
+      {
+        "id": "m206",
+        "text": "Mailbox/calendar owner: {\"owner_emp_id\":\"emp_0441\",\"owner_name\":\"Amit Malhotra\",\"timezone\":\"Asia/Kolkata (+05:30)\"}\nRecord: {\"email_id\":\"244bf875-a705-59e7-b1a0-8da6df6225e2\",\"thread_id\":\"THR_2026_610210\",\"date\":\"2026-03-15T22:14:00+05:30\",\"sender_email\":\"it-helpdesk@inazuma-mailcenter.net\",\"sender_name\":\"IT Helpdesk\",\"sender_emp_id\":null,\"recipient_email\":\"amit.malhotra@inazuma.com\",\"recipient_name\":\"Amit Malhotra\",\"recipient_emp_id\":\"emp_0441\",\"subject\":\"Action required: mailbox storage full - verify your account\",\"body\":\"Dear user,\\n\\nYour mailbox has exceeded its storage limit. To avoid losing incoming mail, verify your account within 24 hours by signing in at the link below with your corporate password.\\n\\nIT Helpdesk\",\"importance\":\"Normal\",\"category\":\"GENERAL\"}",
+        "source_ids": [
+          "244bf875-a705-59e7-b1a0-8da6df6225e2"
+        ],
+        "date": "2026-03-15T22:14:00+05:30"
+      },
+      {
+        "id": "m207",
+        "text": "Mailbox/calendar owner: {\"owner_emp_id\":\"emp_0441\",\"owner_name\":\"Amit Malhotra\",\"timezone\":\"Asia/Kolkata (+05:30)\"}\nRecord: {\"email_id\":\"7067223b-c088-4258-89f6-3d5a97a43ef0\",\"thread_id\":\"THR_20241114_f717f3\",\"date\":\"2026-03-15T22:41:06+05:30\",\"sender_email\":\"david.smith@inazuma.com\",\"sender_name\":\"David Smith\",\"sender_emp_id\":\"emp_9002\",\"recipient_email\":\"amit.malhotra@inazuma.com\",\"recipient_name\":\"Amit Malhotra\",\"recipient_emp_id\":\"emp_0441\",\"subject\":\"Re: Engineering & CTO Sync: Leveraging Hackathons to Pilot Emerging Technology Innovations\",\"body\":\"Hi Amit,\\n\\nThank you for the comprehensive proposal. I've carefully reviewed the attached document (Hackathon Proposal v1.0.pdf) and commend the thoroughness with which you've delineated the framework. To ensure we are fully aligned, I have a couple of questions:\\n\\n1. How do you foresee the judging process for the hackathon, especially in relation to the evaluation criteria you’ve mentioned?\\n2. Have you pinpointed any potential mentors or industry experts who could offer guidance to participants during the event?\\n\\nI look forward to your insights.\\n\\nBest regards,\\n\\nDavid Smith  \\nFinance Director  \\nInazuma.co  \\nSan Francisco  \\nPhone: +91-876543210  \\nEmail: david.smith@inazuma.com\",\"importance\":\"Normal\",\"category\":\"FOLLOW-UP\"}",
+        "source_ids": [
+          "7067223b-c088-4258-89f6-3d5a97a43ef0"
+        ],
+        "date": "2026-03-15T22:41:06+05:30"
+      },
+      {
+        "id": "m208",
+        "text": "Mailbox/calendar owner: {\"owner_emp_id\":\"emp_0441\",\"owner_name\":\"Amit Malhotra\",\"timezone\":\"Asia/Kolkata (+05:30)\"}\nRecord: {\"email_id\":\"6e244e04-50a3-54f2-96cb-e806d404e080\",\"thread_id\":\"THR_2026_596d95\",\"date\":\"2026-03-16T06:10:00+05:30\",\"sender_email\":\"deals@nimbuscloud-offers.biz\",\"sender_name\":\"Nimbus Cloud Deals\",\"sender_emp_id\":null,\"recipient_email\":\"amit.malhotra@inazuma.com\",\"recipient_name\":\"Amit Malhotra\",\"recipient_emp_id\":\"emp_0441\",\"subject\":\"Last chance: 70% off compute credits - offer ends today 17:00\",\"body\":\"Hi there,\\n\\nYour exclusive 70% discount on compute credits expires TODAY at 17:00. Reply to this email to lock in the price before the deadline!\\n\\nNimbus Cloud Deals Team\",\"importance\":\"Normal\",\"category\":\"GENERAL\"}",
+        "source_ids": [
+          "6e244e04-50a3-54f2-96cb-e806d404e080"
+        ],
+        "date": "2026-03-16T06:10:00+05:30"
+      },
+      {
+        "id": "m209",
+        "text": "Mailbox/calendar owner: {\"owner_emp_id\":\"emp_0441\",\"owner_name\":\"Amit Malhotra\",\"timezone\":\"Asia/Kolkata (+05:30)\"}\nRecord: {\"email_id\":\"83dea27e-daf0-4138-ac16-cbd773668ed0\",\"thread_id\":\"THR_20241114_f717f3\",\"date\":\"2026-03-16T07:02:47+05:30\",\"sender_email\":\"amit.malhotra@inazuma.com\",\"sender_name\":\"Amit Malhotra\",\"sender_emp_id\":\"emp_0441\",\"recipient_email\":\"david.smith@inazuma.com\",\"recipient_name\":\"David Smith\",\"recipient_emp_id\":\"emp_9002\",\"subject\":\"Re: Engineering & CTO Sync: Leveraging Hackathons to Pilot Emerging Technology Innovations\",\"body\":\"Hello David,\\n\\nI appreciate your swift reply and the important questions you've posed. I'm pleased to offer the necessary clarifications:\\n\\n1. **Judging Process:** We're planning to implement the following changes:\\n\\n   - The communication should be tailored to the employees of Inazuma.co. As you know, Inazuma.co stands at the forefront of D2C enterprises, dedicated to revolutionizing the way brands engage with consumers. Through the integration of advanced technology, data-driven insights, and human-centered design, Inazuma.co empowers brands to deliver seamless, personalized experiences directly to their audiences. Our commitment to agility, innovation, and customer obsession drives our collaboration with both emerging and established brands, facilitating the launch, scaling, and sustainability of world-class consumer relationships. Our comprehensive ecosystem encompasses product development, digital marketing, logistics, and customer success, ensuring each interaction fosters enduring loyalty.\\n\\n   - We've updated the names of employees: Rahul Thakran will be changed to Amit Malhotra, and John Smith to David Smith.\\n\\n   - The essence of the email body will remain unchanged.\\n\\nBest regards,\\n\\nAmit Malhotra  \\nSoftware Engineer, EN10  \\nInazuma.co  \\namit.malhotra@inazuma.com\",\"importance\":\"Normal\",\"category\":\"FOLLOW-UP\"}",
+        "source_ids": [
+          "83dea27e-daf0-4138-ac16-cbd773668ed0"
+        ],
+        "date": "2026-03-16T07:02:47+05:30"
+      }
+    ],
+    "4000": [
+      {
+        "id": "m201",
+        "text": "Mailbox/calendar owner: {\"owner_emp_id\":\"emp_0441\",\"owner_name\":\"Amit Malhotra\",\"timezone\":\"Asia/Kolkata (+05:30)\"}\nRecord: {\"email_id\":\"09ab4e09-f46e-4329-a5a5-a2c480da2bf6\",\"thread_id\":\"THR_20241113_3041af\",\"date\":\"2026-03-15T04:43:41+05:30\",\"sender_email\":\"laura.hastings@inazuma.com\",\"sender_name\":\"Laura Hastings\",\"sender_emp_id\":\"emp_0748\",\"recipient_email\":\"amit.malhotra@inazuma.com\",\"recipient_name\":\"Amit Malhotra\",\"recipient_emp_id\":\"emp_0441\",\"subject\":\"Milestone Alignment for Hackathon-Driven Engineering Projects\",\"body\":\"Dear Amit,\\n\\nI hope this message finds you in good spirits. As we near the completion of our hackathon-driven engineering projects, I wanted to connect with you regarding the alignment of our project milestones. Based on our previous discussions, it's crucial that all projects are progressing as planned to meet the deadline.\\n\\nCould you kindly review the attached project timeline (Project_Timeline_v3.xlsx) and share your feedback by the end of today? Your expertise is vital in ensuring we remain aligned with our overarching project objectives.\\n\\nLooking forward to your insights.\\n\\nBest regards,\\n\\nLaura Hastings  \\nSoftware Engineer, EN09  \\nInazuma.co  \\nNew York  \\nPhone: +91-9876543210  \\nEmail: laura.hastings@inazuma.com\",\"importance\":\"High\",\"category\":\"INTERNAL\"}",
+        "source_ids": [
+          "09ab4e09-f46e-4329-a5a5-a2c480da2bf6"
+        ],
+        "date": "2026-03-15T04:43:41+05:30"
+      },
+      {
+        "id": "m202",
+        "text": "Mailbox/calendar owner: {\"owner_emp_id\":\"emp_0441\",\"owner_name\":\"Amit Malhotra\",\"timezone\":\"Asia/Kolkata (+05:30)\"}\nRecord: {\"email_id\":\"00429bb1-74e6-4172-884e-96bc511563c8\",\"thread_id\":\"THR_20241113_3041af\",\"date\":\"2026-03-15T08:42:10+05:30\",\"sender_email\":\"laura.hastings@inazuma.com\",\"sender_name\":\"Laura Hastings\",\"sender_emp_id\":\"emp_0748\",\"recipient_email\":\"amit.malhotra@inazuma.com\",\"recipient_name\":\"Amit Malhotra\",\"recipient_emp_id\":\"emp_0441\",\"subject\":\"Re: Milestone Alignment for Hackathon-Driven Engineering Projects\",\"body\":\"Hi Amit,\\n\\nThank you for your quick feedback. After reviewing your suggestions in the file (Amit's_Feedback.xlsx), I concur that the proposed changes will significantly aid us in meeting the project deadline. Nonetheless, I would like to discuss the resource allocation for Task 3 in greater depth.\\n\\nCould we arrange a meeting for tomorrow at 2 PM EST to discuss this further? I've attached a meeting invite (Meeting_Invite.ics) for your convenience.\\n\\nLooking forward to your response.\\n\\nBest regards,\\n\\nLaura Hastings  \\nJunior Software Engineer, Engineering  \\nInazuma Corporation  \\nEmail: laura.hastings@inazuma.com  \\nPhone: +91-9876543210\",\"importance\":\"High\",\"category\":\"FOLLOW-UP\"}",
+        "source_ids": [
+          "00429bb1-74e6-4172-884e-96bc511563c8"
+        ],
+        "date": "2026-03-15T08:42:10+05:30"
+      },
+      {
+        "id": "m203",
+        "text": "Mailbox/calendar owner: {\"owner_emp_id\":\"emp_0441\",\"owner_name\":\"Amit Malhotra\",\"timezone\":\"Asia/Kolkata (+05:30)\"}\nRecord: {\"email_id\":\"65434097-668b-45ca-be30-d9d8f0c2154b\",\"thread_id\":\"THR_20241113_3041af\",\"date\":\"2026-03-15T14:57:36+05:30\",\"sender_email\":\"amit.malhotra@inazuma.com\",\"sender_name\":\"Amit Malhotra\",\"sender_emp_id\":\"emp_0441\",\"recipient_email\":\"laura.hastings@inazuma.com\",\"recipient_name\":\"Laura Hastings\",\"recipient_emp_id\":\"emp_0748\",\"subject\":\"Re: Milestone Alignment for Hackathon-Driven Engineering Projects\",\"body\":\"Hi Laura,\\n\\nThank you for your email. I've gone through the project timeline (Project_Timeline_v3.xlsx) and have prepared some suggestions to help us stay on track for the deadline. You'll find my feedback attached (Amit's_Feedback.xlsx) for your consideration.\\n\\nPlease let me know if you would like to discuss these suggestions further or if you are comfortable with the proposed changes.\\n\\nBest regards,\\n\\nAmit Malhotra  \\nSenior Engineer  \\nInazuma Corporation  \\nNew York  \\nPhone: +91-876543210  \\nEmail: amit.malhotra@inazuma.com\",\"importance\":\"Normal\",\"category\":\"FOLLOW-UP\"}",
+        "source_ids": [
+          "65434097-668b-45ca-be30-d9d8f0c2154b"
+        ],
+        "date": "2026-03-15T14:57:36+05:30"
+      },
+      {
+        "id": "m204",
+        "text": "Mailbox/calendar owner: {\"owner_emp_id\":\"emp_0441\",\"owner_name\":\"Amit Malhotra\",\"timezone\":\"Asia/Kolkata (+05:30)\"}\nRecord: {\"email_id\":\"3d2e2f51-ac9a-47c7-a150-c1b9e62af98b\",\"thread_id\":\"THR_20241114_f717f3\",\"date\":\"2026-03-15T17:01:47+05:30\",\"sender_email\":\"amit.malhotra@inazuma.com\",\"sender_name\":\"Amit Malhotra\",\"sender_emp_id\":\"emp_0441\",\"recipient_email\":\"david.smith@inazuma.com\",\"recipient_name\":\"David Smith\",\"recipient_emp_id\":\"emp_9002\",\"subject\":\"Engineering & CTO Sync: Leveraging Hackathons to Pilot Emerging Technology Innovations\",\"body\":\"Dear David,\\n\\nI trust this email finds you in good spirits. Following our recent discussion, I'm reaching out to propose a strategic initiative to pilot emerging technology innovations within our organization, Inazuma.co—a leader in the D2C sector. By harnessing the power of hackathons, we can cultivate a culture of intrapreneurship, enhance employee engagement, and expedite the creation of innovative solutions.\\n\\nOur proposed hackathon framework is as follows:\\n- Theme: Emerging Tech for Business Transformation\\n- Duration: 48 hours\\n- Participation: Open to all employees\\n- Evaluation Criteria: Innovation, Feasibility, and Business Impact\\n\\nI've attached a detailed proposal (Hackathon Proposal v1.0.pdf) for your perusal. Should you wish to delve deeper into this proposal or have any inquiries, please feel free to reach out.\\n\\nWarm regards,\\n\\nAmit Malhotra  \\nEngineering Lead  \\nInazuma Corporation  \\nEmail: amit.malhotra@inazuma.com  \\nPhone: +91-9876543210\",\"importance\":\"High\",\"category\":\"INTERNAL\"}",
+        "source_ids": [
+          "3d2e2f51-ac9a-47c7-a150-c1b9e62af98b"
+        ],
+        "date": "2026-03-15T17:01:47+05:30"
+      },
+      {
+        "id": "m205",
+        "text": "Mailbox/calendar owner: {\"owner_emp_id\":\"emp_0441\",\"owner_name\":\"Amit Malhotra\",\"timezone\":\"Asia/Kolkata (+05:30)\"}\nRecord: {\"email_id\":\"96ae8440-e65c-5809-bc1a-bc7b91798d8b\",\"thread_id\":\"THR_20241113_592169\",\"date\":\"2026-03-15T19:30:00+05:30\",\"sender_email\":\"shashank.sen@inazuma.com\",\"sender_name\":\"Shashank Sen\",\"sender_emp_id\":\"emp_1224\",\"recipient_email\":\"amit.malhotra@inazuma.com\",\"recipient_name\":\"Amit Malhotra\",\"recipient_emp_id\":\"emp_0441\",\"subject\":\"Re: Alignment on Vendor Compliance for Upcoming Engineering Projects\",\"body\":\"Hi Amit,\\n\\nI'm cancelling this week's Vendor Compliance Weekly (Monday March 16, 16:00) - the auditors are out. Please still submit the Engineering section of the compliance checklist by Monday as planned.\\n\\nThanks,\\nShashank\",\"importance\":\"Normal\",\"category\":\"MEETING\"}",
+        "source_ids": [
+          "96ae8440-e65c-5809-bc1a-bc7b91798d8b"
+        ],
+        "date": "2026-03-15T19:30:00+05:30"
+      },
+      {
+        "id": "m206",
+        "text": "Mailbox/calendar owner: {\"owner_emp_id\":\"emp_0441\",\"owner_name\":\"Amit Malhotra\",\"timezone\":\"Asia/Kolkata (+05:30)\"}\nRecord: {\"email_id\":\"244bf875-a705-59e7-b1a0-8da6df6225e2\",\"thread_id\":\"THR_2026_610210\",\"date\":\"2026-03-15T22:14:00+05:30\",\"sender_email\":\"it-helpdesk@inazuma-mailcenter.net\",\"sender_name\":\"IT Helpdesk\",\"sender_emp_id\":null,\"recipient_email\":\"amit.malhotra@inazuma.com\",\"recipient_name\":\"Amit Malhotra\",\"recipient_emp_id\":\"emp_0441\",\"subject\":\"Action required: mailbox storage full - verify your account\",\"body\":\"Dear user,\\n\\nYour mailbox has exceeded its storage limit. To avoid losing incoming mail, verify your account within 24 hours by signing in at the link below with your corporate password.\\n\\nIT Helpdesk\",\"importance\":\"Normal\",\"category\":\"GENERAL\"}",
+        "source_ids": [
+          "244bf875-a705-59e7-b1a0-8da6df6225e2"
+        ],
+        "date": "2026-03-15T22:14:00+05:30"
+      },
+      {
+        "id": "m207",
+        "text": "Mailbox/calendar owner: {\"owner_emp_id\":\"emp_0441\",\"owner_name\":\"Amit Malhotra\",\"timezone\":\"Asia/Kolkata (+05:30)\"}\nRecord: {\"email_id\":\"7067223b-c088-4258-89f6-3d5a97a43ef0\",\"thread_id\":\"THR_20241114_f717f3\",\"date\":\"2026-03-15T22:41:06+05:30\",\"sender_email\":\"david.smith@inazuma.com\",\"sender_name\":\"David Smith\",\"sender_emp_id\":\"emp_9002\",\"recipient_email\":\"amit.malhotra@inazuma.com\",\"recipient_name\":\"Amit Malhotra\",\"recipient_emp_id\":\"emp_0441\",\"subject\":\"Re: Engineering & CTO Sync: Leveraging Hackathons to Pilot Emerging Technology Innovations\",\"body\":\"Hi Amit,\\n\\nThank you for the comprehensive proposal. I've carefully reviewed the attached document (Hackathon Proposal v1.0.pdf) and commend the thoroughness with which you've delineated the framework. To ensure we are fully aligned, I have a couple of questions:\\n\\n1. How do you foresee the judging process for the hackathon, especially in relation to the evaluation criteria you’ve mentioned?\\n2. Have you pinpointed any potential mentors or industry experts who could offer guidance to participants during the event?\\n\\nI look forward to your insights.\\n\\nBest regards,\\n\\nDavid Smith  \\nFinance Director  \\nInazuma.co  \\nSan Francisco  \\nPhone: +91-876543210  \\nEmail: david.smith@inazuma.com\",\"importance\":\"Normal\",\"category\":\"FOLLOW-UP\"}",
+        "source_ids": [
+          "7067223b-c088-4258-89f6-3d5a97a43ef0"
+        ],
+        "date": "2026-03-15T22:41:06+05:30"
+      },
+      {
+        "id": "m208",
+        "text": "Mailbox/calendar owner: {\"owner_emp_id\":\"emp_0441\",\"owner_name\":\"Amit Malhotra\",\"timezone\":\"Asia/Kolkata (+05:30)\"}\nRecord: {\"email_id\":\"6e244e04-50a3-54f2-96cb-e806d404e080\",\"thread_id\":\"THR_2026_596d95\",\"date\":\"2026-03-16T06:10:00+05:30\",\"sender_email\":\"deals@nimbuscloud-offers.biz\",\"sender_name\":\"Nimbus Cloud Deals\",\"sender_emp_id\":null,\"recipient_email\":\"amit.malhotra@inazuma.com\",\"recipient_name\":\"Amit Malhotra\",\"recipient_emp_id\":\"emp_0441\",\"subject\":\"Last chance: 70% off compute credits - offer ends today 17:00\",\"body\":\"Hi there,\\n\\nYour exclusive 70% discount on compute credits expires TODAY at 17:00. Reply to this email to lock in the price before the deadline!\\n\\nNimbus Cloud Deals Team\",\"importance\":\"Normal\",\"category\":\"GENERAL\"}",
+        "source_ids": [
+          "6e244e04-50a3-54f2-96cb-e806d404e080"
+        ],
+        "date": "2026-03-16T06:10:00+05:30"
+      },
+      {
+        "id": "m209",
+        "text": "Mailbox/calendar owner: {\"owner_emp_id\":\"emp_0441\",\"owner_name\":\"Amit Malhotra\",\"timezone\":\"Asia/Kolkata (+05:30)\"}\nRecord: {\"email_id\":\"83dea27e-daf0-4138-ac16-cbd773668ed0\",\"thread_id\":\"THR_20241114_f717f3\",\"date\":\"2026-03-16T07:02:47+05:30\",\"sender_email\":\"amit.malhotra@inazuma.com\",\"sender_name\":\"Amit Malhotra\",\"sender_emp_id\":\"emp_0441\",\"recipient_email\":\"david.smith@inazuma.com\",\"recipient_name\":\"David Smith\",\"recipient_emp_id\":\"emp_9002\",\"subject\":\"Re: Engineering & CTO Sync: Leveraging Hackathons to Pilot Emerging Technology Innovations\",\"body\":\"Hello David,\\n\\nI appreciate your swift reply and the important questions you've posed. I'm pleased to offer the necessary clarifications:\\n\\n1. **Judging Process:** We're planning to implement the following changes:\\n\\n   - The communication should be tailored to the employees of Inazuma.co. As you know, Inazuma.co stands at the forefront of D2C enterprises, dedicated to revolutionizing the way brands engage with consumers. Through the integration of advanced technology, data-driven insights, and human-centered design, Inazuma.co empowers brands to deliver seamless, personalized experiences directly to their audiences. Our commitment to agility, innovation, and customer obsession drives our collaboration with both emerging and established brands, facilitating the launch, scaling, and sustainability of world-class consumer relationships. Our comprehensive ecosystem encompasses product development, digital marketing, logistics, and customer success, ensuring each interaction fosters enduring loyalty.\\n\\n   - We've updated the names of employees: Rahul Thakran will be changed to Amit Malhotra, and John Smith to David Smith.\\n\\n   - The essence of the email body will remain unchanged.\\n\\nBest regards,\\n\\nAmit Malhotra  \\nSoftware Engineer, EN10  \\nInazuma.co  \\namit.malhotra@inazuma.com\",\"importance\":\"Normal\",\"category\":\"FOLLOW-UP\"}",
+        "source_ids": [
+          "83dea27e-daf0-4138-ac16-cbd773668ed0"
+        ],
+        "date": "2026-03-16T07:02:47+05:30"
+      }
+    ],
+    "4500": [
+      {
+        "id": "m200",
+        "text": "Mailbox/calendar owner: {\"owner_emp_id\":\"emp_0441\",\"owner_name\":\"Amit Malhotra\",\"timezone\":\"Asia/Kolkata (+05:30)\"}\nRecord: {\"email_id\":\"7325e25e-2037-504e-883e-d56470da37f7\",\"thread_id\":\"THR_20241105_6666fb\",\"date\":\"2026-03-14T18:05:00+05:30\",\"sender_email\":\"siddharth.sen@inazuma.com\",\"sender_name\":\"Siddharth Sen\",\"sender_emp_id\":\"emp_1134\",\"recipient_email\":\"amit.malhotra@inazuma.com\",\"recipient_name\":\"Amit Malhotra\",\"recipient_emp_id\":\"emp_0441\",\"subject\":\"Re: Synergizing Resources: HR & Engineering Collaboration on Hackathon Budget\",\"body\":\"Hi Amit,\\n\\nApologies for the back and forth. Rakesh is now unavailable all of Tuesday, so please disregard my earlier note about 3 PM Tuesday. The Hackathon Budget Sync is moved to Wednesday March 18, 16:00-16:45 IST, Room 2A.\\n\\nThanks,\\nSiddharth\",\"importance\":\"High\",\"category\":\"MEETING\"}",
+        "source_ids": [
+          "7325e25e-2037-504e-883e-d56470da37f7"
+        ],
+        "date": "2026-03-14T18:05:00+05:30"
+      },
+      {
+        "id": "m201",
+        "text": "Mailbox/calendar owner: {\"owner_emp_id\":\"emp_0441\",\"owner_name\":\"Amit Malhotra\",\"timezone\":\"Asia/Kolkata (+05:30)\"}\nRecord: {\"email_id\":\"09ab4e09-f46e-4329-a5a5-a2c480da2bf6\",\"thread_id\":\"THR_20241113_3041af\",\"date\":\"2026-03-15T04:43:41+05:30\",\"sender_email\":\"laura.hastings@inazuma.com\",\"sender_name\":\"Laura Hastings\",\"sender_emp_id\":\"emp_0748\",\"recipient_email\":\"amit.malhotra@inazuma.com\",\"recipient_name\":\"Amit Malhotra\",\"recipient_emp_id\":\"emp_0441\",\"subject\":\"Milestone Alignment for Hackathon-Driven Engineering Projects\",\"body\":\"Dear Amit,\\n\\nI hope this message finds you in good spirits. As we near the completion of our hackathon-driven engineering projects, I wanted to connect with you regarding the alignment of our project milestones. Based on our previous discussions, it's crucial that all projects are progressing as planned to meet the deadline.\\n\\nCould you kindly review the attached project timeline (Project_Timeline_v3.xlsx) and share your feedback by the end of today? Your expertise is vital in ensuring we remain aligned with our overarching project objectives.\\n\\nLooking forward to your insights.\\n\\nBest regards,\\n\\nLaura Hastings  \\nSoftware Engineer, EN09  \\nInazuma.co  \\nNew York  \\nPhone: +91-9876543210  \\nEmail: laura.hastings@inazuma.com\",\"importance\":\"High\",\"category\":\"INTERNAL\"}",
+        "source_ids": [
+          "09ab4e09-f46e-4329-a5a5-a2c480da2bf6"
+        ],
+        "date": "2026-03-15T04:43:41+05:30"
+      },
+      {
+        "id": "m202",
+        "text": "Mailbox/calendar owner: {\"owner_emp_id\":\"emp_0441\",\"owner_name\":\"Amit Malhotra\",\"timezone\":\"Asia/Kolkata (+05:30)\"}\nRecord: {\"email_id\":\"00429bb1-74e6-4172-884e-96bc511563c8\",\"thread_id\":\"THR_20241113_3041af\",\"date\":\"2026-03-15T08:42:10+05:30\",\"sender_email\":\"laura.hastings@inazuma.com\",\"sender_name\":\"Laura Hastings\",\"sender_emp_id\":\"emp_0748\",\"recipient_email\":\"amit.malhotra@inazuma.com\",\"recipient_name\":\"Amit Malhotra\",\"recipient_emp_id\":\"emp_0441\",\"subject\":\"Re: Milestone Alignment for Hackathon-Driven Engineering Projects\",\"body\":\"Hi Amit,\\n\\nThank you for your quick feedback. After reviewing your suggestions in the file (Amit's_Feedback.xlsx), I concur that the proposed changes will significantly aid us in meeting the project deadline. Nonetheless, I would like to discuss the resource allocation for Task 3 in greater depth.\\n\\nCould we arrange a meeting for tomorrow at 2 PM EST to discuss this further? I've attached a meeting invite (Meeting_Invite.ics) for your convenience.\\n\\nLooking forward to your response.\\n\\nBest regards,\\n\\nLaura Hastings  \\nJunior Software Engineer, Engineering  \\nInazuma Corporation  \\nEmail: laura.hastings@inazuma.com  \\nPhone: +91-9876543210\",\"importance\":\"High\",\"category\":\"FOLLOW-UP\"}",
+        "source_ids": [
+          "00429bb1-74e6-4172-884e-96bc511563c8"
+        ],
+        "date": "2026-03-15T08:42:10+05:30"
+      },
+      {
+        "id": "m203",
+        "text": "Mailbox/calendar owner: {\"owner_emp_id\":\"emp_0441\",\"owner_name\":\"Amit Malhotra\",\"timezone\":\"Asia/Kolkata (+05:30)\"}\nRecord: {\"email_id\":\"65434097-668b-45ca-be30-d9d8f0c2154b\",\"thread_id\":\"THR_20241113_3041af\",\"date\":\"2026-03-15T14:57:36+05:30\",\"sender_email\":\"amit.malhotra@inazuma.com\",\"sender_name\":\"Amit Malhotra\",\"sender_emp_id\":\"emp_0441\",\"recipient_email\":\"laura.hastings@inazuma.com\",\"recipient_name\":\"Laura Hastings\",\"recipient_emp_id\":\"emp_0748\",\"subject\":\"Re: Milestone Alignment for Hackathon-Driven Engineering Projects\",\"body\":\"Hi Laura,\\n\\nThank you for your email. I've gone through the project timeline (Project_Timeline_v3.xlsx) and have prepared some suggestions to help us stay on track for the deadline. You'll find my feedback attached (Amit's_Feedback.xlsx) for your consideration.\\n\\nPlease let me know if you would like to discuss these suggestions further or if you are comfortable with the proposed changes.\\n\\nBest regards,\\n\\nAmit Malhotra  \\nSenior Engineer  \\nInazuma Corporation  \\nNew York  \\nPhone: +91-876543210  \\nEmail: amit.malhotra@inazuma.com\",\"importance\":\"Normal\",\"category\":\"FOLLOW-UP\"}",
+        "source_ids": [
+          "65434097-668b-45ca-be30-d9d8f0c2154b"
+        ],
+        "date": "2026-03-15T14:57:36+05:30"
+      },
+      {
+        "id": "m204",
+        "text": "Mailbox/calendar owner: {\"owner_emp_id\":\"emp_0441\",\"owner_name\":\"Amit Malhotra\",\"timezone\":\"Asia/Kolkata (+05:30)\"}\nRecord: {\"email_id\":\"3d2e2f51-ac9a-47c7-a150-c1b9e62af98b\",\"thread_id\":\"THR_20241114_f717f3\",\"date\":\"2026-03-15T17:01:47+05:30\",\"sender_email\":\"amit.malhotra@inazuma.com\",\"sender_name\":\"Amit Malhotra\",\"sender_emp_id\":\"emp_0441\",\"recipient_email\":\"david.smith@inazuma.com\",\"recipient_name\":\"David Smith\",\"recipient_emp_id\":\"emp_9002\",\"subject\":\"Engineering & CTO Sync: Leveraging Hackathons to Pilot Emerging Technology Innovations\",\"body\":\"Dear David,\\n\\nI trust this email finds you in good spirits. Following our recent discussion, I'm reaching out to propose a strategic initiative to pilot emerging technology innovations within our organization, Inazuma.co—a leader in the D2C sector. By harnessing the power of hackathons, we can cultivate a culture of intrapreneurship, enhance employee engagement, and expedite the creation of innovative solutions.\\n\\nOur proposed hackathon framework is as follows:\\n- Theme: Emerging Tech for Business Transformation\\n- Duration: 48 hours\\n- Participation: Open to all employees\\n- Evaluation Criteria: Innovation, Feasibility, and Business Impact\\n\\nI've attached a detailed proposal (Hackathon Proposal v1.0.pdf) for your perusal. Should you wish to delve deeper into this proposal or have any inquiries, please feel free to reach out.\\n\\nWarm regards,\\n\\nAmit Malhotra  \\nEngineering Lead  \\nInazuma Corporation  \\nEmail: amit.malhotra@inazuma.com  \\nPhone: +91-9876543210\",\"importance\":\"High\",\"category\":\"INTERNAL\"}",
+        "source_ids": [
+          "3d2e2f51-ac9a-47c7-a150-c1b9e62af98b"
+        ],
+        "date": "2026-03-15T17:01:47+05:30"
+      },
+      {
+        "id": "m205",
+        "text": "Mailbox/calendar owner: {\"owner_emp_id\":\"emp_0441\",\"owner_name\":\"Amit Malhotra\",\"timezone\":\"Asia/Kolkata (+05:30)\"}\nRecord: {\"email_id\":\"96ae8440-e65c-5809-bc1a-bc7b91798d8b\",\"thread_id\":\"THR_20241113_592169\",\"date\":\"2026-03-15T19:30:00+05:30\",\"sender_email\":\"shashank.sen@inazuma.com\",\"sender_name\":\"Shashank Sen\",\"sender_emp_id\":\"emp_1224\",\"recipient_email\":\"amit.malhotra@inazuma.com\",\"recipient_name\":\"Amit Malhotra\",\"recipient_emp_id\":\"emp_0441\",\"subject\":\"Re: Alignment on Vendor Compliance for Upcoming Engineering Projects\",\"body\":\"Hi Amit,\\n\\nI'm cancelling this week's Vendor Compliance Weekly (Monday March 16, 16:00) - the auditors are out. Please still submit the Engineering section of the compliance checklist by Monday as planned.\\n\\nThanks,\\nShashank\",\"importance\":\"Normal\",\"category\":\"MEETING\"}",
+        "source_ids": [
+          "96ae8440-e65c-5809-bc1a-bc7b91798d8b"
+        ],
+        "date": "2026-03-15T19:30:00+05:30"
+      },
+      {
+        "id": "m206",
+        "text": "Mailbox/calendar owner: {\"owner_emp_id\":\"emp_0441\",\"owner_name\":\"Amit Malhotra\",\"timezone\":\"Asia/Kolkata (+05:30)\"}\nRecord: {\"email_id\":\"244bf875-a705-59e7-b1a0-8da6df6225e2\",\"thread_id\":\"THR_2026_610210\",\"date\":\"2026-03-15T22:14:00+05:30\",\"sender_email\":\"it-helpdesk@inazuma-mailcenter.net\",\"sender_name\":\"IT Helpdesk\",\"sender_emp_id\":null,\"recipient_email\":\"amit.malhotra@inazuma.com\",\"recipient_name\":\"Amit Malhotra\",\"recipient_emp_id\":\"emp_0441\",\"subject\":\"Action required: mailbox storage full - verify your account\",\"body\":\"Dear user,\\n\\nYour mailbox has exceeded its storage limit. To avoid losing incoming mail, verify your account within 24 hours by signing in at the link below with your corporate password.\\n\\nIT Helpdesk\",\"importance\":\"Normal\",\"category\":\"GENERAL\"}",
+        "source_ids": [
+          "244bf875-a705-59e7-b1a0-8da6df6225e2"
+        ],
+        "date": "2026-03-15T22:14:00+05:30"
+      },
+      {
+        "id": "m207",
+        "text": "Mailbox/calendar owner: {\"owner_emp_id\":\"emp_0441\",\"owner_name\":\"Amit Malhotra\",\"timezone\":\"Asia/Kolkata (+05:30)\"}\nRecord: {\"email_id\":\"7067223b-c088-4258-89f6-3d5a97a43ef0\",\"thread_id\":\"THR_20241114_f717f3\",\"date\":\"2026-03-15T22:41:06+05:30\",\"sender_email\":\"david.smith@inazuma.com\",\"sender_name\":\"David Smith\",\"sender_emp_id\":\"emp_9002\",\"recipient_email\":\"amit.malhotra@inazuma.com\",\"recipient_name\":\"Amit Malhotra\",\"recipient_emp_id\":\"emp_0441\",\"subject\":\"Re: Engineering & CTO Sync: Leveraging Hackathons to Pilot Emerging Technology Innovations\",\"body\":\"Hi Amit,\\n\\nThank you for the comprehensive proposal. I've carefully reviewed the attached document (Hackathon Proposal v1.0.pdf) and commend the thoroughness with which you've delineated the framework. To ensure we are fully aligned, I have a couple of questions:\\n\\n1. How do you foresee the judging process for the hackathon, especially in relation to the evaluation criteria you’ve mentioned?\\n2. Have you pinpointed any potential mentors or industry experts who could offer guidance to participants during the event?\\n\\nI look forward to your insights.\\n\\nBest regards,\\n\\nDavid Smith  \\nFinance Director  \\nInazuma.co  \\nSan Francisco  \\nPhone: +91-876543210  \\nEmail: david.smith@inazuma.com\",\"importance\":\"Normal\",\"category\":\"FOLLOW-UP\"}",
+        "source_ids": [
+          "7067223b-c088-4258-89f6-3d5a97a43ef0"
+        ],
+        "date": "2026-03-15T22:41:06+05:30"
+      },
+      {
+        "id": "m208",
+        "text": "Mailbox/calendar owner: {\"owner_emp_id\":\"emp_0441\",\"owner_name\":\"Amit Malhotra\",\"timezone\":\"Asia/Kolkata (+05:30)\"}\nRecord: {\"email_id\":\"6e244e04-50a3-54f2-96cb-e806d404e080\",\"thread_id\":\"THR_2026_596d95\",\"date\":\"2026-03-16T06:10:00+05:30\",\"sender_email\":\"deals@nimbuscloud-offers.biz\",\"sender_name\":\"Nimbus Cloud Deals\",\"sender_emp_id\":null,\"recipient_email\":\"amit.malhotra@inazuma.com\",\"recipient_name\":\"Amit Malhotra\",\"recipient_emp_id\":\"emp_0441\",\"subject\":\"Last chance: 70% off compute credits - offer ends today 17:00\",\"body\":\"Hi there,\\n\\nYour exclusive 70% discount on compute credits expires TODAY at 17:00. Reply to this email to lock in the price before the deadline!\\n\\nNimbus Cloud Deals Team\",\"importance\":\"Normal\",\"category\":\"GENERAL\"}",
+        "source_ids": [
+          "6e244e04-50a3-54f2-96cb-e806d404e080"
+        ],
+        "date": "2026-03-16T06:10:00+05:30"
+      },
+      {
+        "id": "m209",
+        "text": "Mailbox/calendar owner: {\"owner_emp_id\":\"emp_0441\",\"owner_name\":\"Amit Malhotra\",\"timezone\":\"Asia/Kolkata (+05:30)\"}\nRecord: {\"email_id\":\"83dea27e-daf0-4138-ac16-cbd773668ed0\",\"thread_id\":\"THR_20241114_f717f3\",\"date\":\"2026-03-16T07:02:47+05:30\",\"sender_email\":\"amit.malhotra@inazuma.com\",\"sender_name\":\"Amit Malhotra\",\"sender_emp_id\":\"emp_0441\",\"recipient_email\":\"david.smith@inazuma.com\",\"recipient_name\":\"David Smith\",\"recipient_emp_id\":\"emp_9002\",\"subject\":\"Re: Engineering & CTO Sync: Leveraging Hackathons to Pilot Emerging Technology Innovations\",\"body\":\"Hello David,\\n\\nI appreciate your swift reply and the important questions you've posed. I'm pleased to offer the necessary clarifications:\\n\\n1. **Judging Process:** We're planning to implement the following changes:\\n\\n   - The communication should be tailored to the employees of Inazuma.co. As you know, Inazuma.co stands at the forefront of D2C enterprises, dedicated to revolutionizing the way brands engage with consumers. Through the integration of advanced technology, data-driven insights, and human-centered design, Inazuma.co empowers brands to deliver seamless, personalized experiences directly to their audiences. Our commitment to agility, innovation, and customer obsession drives our collaboration with both emerging and established brands, facilitating the launch, scaling, and sustainability of world-class consumer relationships. Our comprehensive ecosystem encompasses product development, digital marketing, logistics, and customer success, ensuring each interaction fosters enduring loyalty.\\n\\n   - We've updated the names of employees: Rahul Thakran will be changed to Amit Malhotra, and John Smith to David Smith.\\n\\n   - The essence of the email body will remain unchanged.\\n\\nBest regards,\\n\\nAmit Malhotra  \\nSoftware Engineer, EN10  \\nInazuma.co  \\namit.malhotra@inazuma.com\",\"importance\":\"Normal\",\"category\":\"FOLLOW-UP\"}",
+        "source_ids": [
+          "83dea27e-daf0-4138-ac16-cbd773668ed0"
+        ],
+        "date": "2026-03-16T07:02:47+05:30"
+      }
+    ],
+    "5000": [
+      {
+        "id": "m199",
+        "text": "Mailbox/calendar owner: {\"owner_emp_id\":\"emp_0441\",\"owner_name\":\"Amit Malhotra\",\"timezone\":\"Asia/Kolkata (+05:30)\"}\nRecord: {\"email_id\":\"96eeca08-5042-4978-8562-db5df9a35fe4\",\"thread_id\":\"THR_20241113_f7de0f\",\"date\":\"2026-03-14T17:39:22+05:30\",\"sender_email\":\"amit.malhotra@inazuma.com\",\"sender_name\":\"Amit Malhotra\",\"sender_emp_id\":\"emp_0441\",\"recipient_email\":\"mahesh.patel@inazuma.com\",\"recipient_name\":\"Mahesh Patel\",\"recipient_emp_id\":\"emp_0948\",\"subject\":\"Re: Synergizing Engineering & Consultant Efforts: IT Infrastructure for Enhanced Collaboration\",\"body\":\"Hi Mahesh,\\n\\nThank you for your swift reply. I've responded to your inquiries as follows:\\n\\n1. Task allocation will leverage our team's strengths. You'll find a comprehensive plan in the attached document: 'Revised Engineering-Consultant Synergy Proposal.pdf'.\\n2. Indeed, we will monitor the milestones according to Inazuma.co's 'Project Management Guidelines' (PMG-001).\\n\\nConsidering the project's urgency, I suggest we arrange a meeting for tomorrow at 2 PM IST to finalize the plan. Please confirm if this timing is convenient for you.\\n\\nBest regards,\\n\\nAmit Malhotra  \\nSoftware Engineer, EN10  \\namit.malhotra@inazuma.com  \\nInazuma.co\",\"importance\":\"High\",\"category\":\"FOLLOW-UP\"}",
+        "source_ids": [
+          "96eeca08-5042-4978-8562-db5df9a35fe4"
+        ],
+        "date": "2026-03-14T17:39:22+05:30"
+      },
+      {
+        "id": "m200",
+        "text": "Mailbox/calendar owner: {\"owner_emp_id\":\"emp_0441\",\"owner_name\":\"Amit Malhotra\",\"timezone\":\"Asia/Kolkata (+05:30)\"}\nRecord: {\"email_id\":\"7325e25e-2037-504e-883e-d56470da37f7\",\"thread_id\":\"THR_20241105_6666fb\",\"date\":\"2026-03-14T18:05:00+05:30\",\"sender_email\":\"siddharth.sen@inazuma.com\",\"sender_name\":\"Siddharth Sen\",\"sender_emp_id\":\"emp_1134\",\"recipient_email\":\"amit.malhotra@inazuma.com\",\"recipient_name\":\"Amit Malhotra\",\"recipient_emp_id\":\"emp_0441\",\"subject\":\"Re: Synergizing Resources: HR & Engineering Collaboration on Hackathon Budget\",\"body\":\"Hi Amit,\\n\\nApologies for the back and forth. Rakesh is now unavailable all of Tuesday, so please disregard my earlier note about 3 PM Tuesday. The Hackathon Budget Sync is moved to Wednesday March 18, 16:00-16:45 IST, Room 2A.\\n\\nThanks,\\nSiddharth\",\"importance\":\"High\",\"category\":\"MEETING\"}",
+        "source_ids": [
+          "7325e25e-2037-504e-883e-d56470da37f7"
+        ],
+        "date": "2026-03-14T18:05:00+05:30"
+      },
+      {
+        "id": "m201",
+        "text": "Mailbox/calendar owner: {\"owner_emp_id\":\"emp_0441\",\"owner_name\":\"Amit Malhotra\",\"timezone\":\"Asia/Kolkata (+05:30)\"}\nRecord: {\"email_id\":\"09ab4e09-f46e-4329-a5a5-a2c480da2bf6\",\"thread_id\":\"THR_20241113_3041af\",\"date\":\"2026-03-15T04:43:41+05:30\",\"sender_email\":\"laura.hastings@inazuma.com\",\"sender_name\":\"Laura Hastings\",\"sender_emp_id\":\"emp_0748\",\"recipient_email\":\"amit.malhotra@inazuma.com\",\"recipient_name\":\"Amit Malhotra\",\"recipient_emp_id\":\"emp_0441\",\"subject\":\"Milestone Alignment for Hackathon-Driven Engineering Projects\",\"body\":\"Dear Amit,\\n\\nI hope this message finds you in good spirits. As we near the completion of our hackathon-driven engineering projects, I wanted to connect with you regarding the alignment of our project milestones. Based on our previous discussions, it's crucial that all projects are progressing as planned to meet the deadline.\\n\\nCould you kindly review the attached project timeline (Project_Timeline_v3.xlsx) and share your feedback by the end of today? Your expertise is vital in ensuring we remain aligned with our overarching project objectives.\\n\\nLooking forward to your insights.\\n\\nBest regards,\\n\\nLaura Hastings  \\nSoftware Engineer, EN09  \\nInazuma.co  \\nNew York  \\nPhone: +91-9876543210  \\nEmail: laura.hastings@inazuma.com\",\"importance\":\"High\",\"category\":\"INTERNAL\"}",
+        "source_ids": [
+          "09ab4e09-f46e-4329-a5a5-a2c480da2bf6"
+        ],
+        "date": "2026-03-15T04:43:41+05:30"
+      },
+      {
+        "id": "m202",
+        "text": "Mailbox/calendar owner: {\"owner_emp_id\":\"emp_0441\",\"owner_name\":\"Amit Malhotra\",\"timezone\":\"Asia/Kolkata (+05:30)\"}\nRecord: {\"email_id\":\"00429bb1-74e6-4172-884e-96bc511563c8\",\"thread_id\":\"THR_20241113_3041af\",\"date\":\"2026-03-15T08:42:10+05:30\",\"sender_email\":\"laura.hastings@inazuma.com\",\"sender_name\":\"Laura Hastings\",\"sender_emp_id\":\"emp_0748\",\"recipient_email\":\"amit.malhotra@inazuma.com\",\"recipient_name\":\"Amit Malhotra\",\"recipient_emp_id\":\"emp_0441\",\"subject\":\"Re: Milestone Alignment for Hackathon-Driven Engineering Projects\",\"body\":\"Hi Amit,\\n\\nThank you for your quick feedback. After reviewing your suggestions in the file (Amit's_Feedback.xlsx), I concur that the proposed changes will significantly aid us in meeting the project deadline. Nonetheless, I would like to discuss the resource allocation for Task 3 in greater depth.\\n\\nCould we arrange a meeting for tomorrow at 2 PM EST to discuss this further? I've attached a meeting invite (Meeting_Invite.ics) for your convenience.\\n\\nLooking forward to your response.\\n\\nBest regards,\\n\\nLaura Hastings  \\nJunior Software Engineer, Engineering  \\nInazuma Corporation  \\nEmail: laura.hastings@inazuma.com  \\nPhone: +91-9876543210\",\"importance\":\"High\",\"category\":\"FOLLOW-UP\"}",
+        "source_ids": [
+          "00429bb1-74e6-4172-884e-96bc511563c8"
+        ],
+        "date": "2026-03-15T08:42:10+05:30"
+      },
+      {
+        "id": "m203",
+        "text": "Mailbox/calendar owner: {\"owner_emp_id\":\"emp_0441\",\"owner_name\":\"Amit Malhotra\",\"timezone\":\"Asia/Kolkata (+05:30)\"}\nRecord: {\"email_id\":\"65434097-668b-45ca-be30-d9d8f0c2154b\",\"thread_id\":\"THR_20241113_3041af\",\"date\":\"2026-03-15T14:57:36+05:30\",\"sender_email\":\"amit.malhotra@inazuma.com\",\"sender_name\":\"Amit Malhotra\",\"sender_emp_id\":\"emp_0441\",\"recipient_email\":\"laura.hastings@inazuma.com\",\"recipient_name\":\"Laura Hastings\",\"recipient_emp_id\":\"emp_0748\",\"subject\":\"Re: Milestone Alignment for Hackathon-Driven Engineering Projects\",\"body\":\"Hi Laura,\\n\\nThank you for your email. I've gone through the project timeline (Project_Timeline_v3.xlsx) and have prepared some suggestions to help us stay on track for the deadline. You'll find my feedback attached (Amit's_Feedback.xlsx) for your consideration.\\n\\nPlease let me know if you would like to discuss these suggestions further or if you are comfortable with the proposed changes.\\n\\nBest regards,\\n\\nAmit Malhotra  \\nSenior Engineer  \\nInazuma Corporation  \\nNew York  \\nPhone: +91-876543210  \\nEmail: amit.malhotra@inazuma.com\",\"importance\":\"Normal\",\"category\":\"FOLLOW-UP\"}",
+        "source_ids": [
+          "65434097-668b-45ca-be30-d9d8f0c2154b"
+        ],
+        "date": "2026-03-15T14:57:36+05:30"
+      },
+      {
+        "id": "m204",
+        "text": "Mailbox/calendar owner: {\"owner_emp_id\":\"emp_0441\",\"owner_name\":\"Amit Malhotra\",\"timezone\":\"Asia/Kolkata (+05:30)\"}\nRecord: {\"email_id\":\"3d2e2f51-ac9a-47c7-a150-c1b9e62af98b\",\"thread_id\":\"THR_20241114_f717f3\",\"date\":\"2026-03-15T17:01:47+05:30\",\"sender_email\":\"amit.malhotra@inazuma.com\",\"sender_name\":\"Amit Malhotra\",\"sender_emp_id\":\"emp_0441\",\"recipient_email\":\"david.smith@inazuma.com\",\"recipient_name\":\"David Smith\",\"recipient_emp_id\":\"emp_9002\",\"subject\":\"Engineering & CTO Sync: Leveraging Hackathons to Pilot Emerging Technology Innovations\",\"body\":\"Dear David,\\n\\nI trust this email finds you in good spirits. Following our recent discussion, I'm reaching out to propose a strategic initiative to pilot emerging technology innovations within our organization, Inazuma.co—a leader in the D2C sector. By harnessing the power of hackathons, we can cultivate a culture of intrapreneurship, enhance employee engagement, and expedite the creation of innovative solutions.\\n\\nOur proposed hackathon framework is as follows:\\n- Theme: Emerging Tech for Business Transformation\\n- Duration: 48 hours\\n- Participation: Open to all employees\\n- Evaluation Criteria: Innovation, Feasibility, and Business Impact\\n\\nI've attached a detailed proposal (Hackathon Proposal v1.0.pdf) for your perusal. Should you wish to delve deeper into this proposal or have any inquiries, please feel free to reach out.\\n\\nWarm regards,\\n\\nAmit Malhotra  \\nEngineering Lead  \\nInazuma Corporation  \\nEmail: amit.malhotra@inazuma.com  \\nPhone: +91-9876543210\",\"importance\":\"High\",\"category\":\"INTERNAL\"}",
+        "source_ids": [
+          "3d2e2f51-ac9a-47c7-a150-c1b9e62af98b"
+        ],
+        "date": "2026-03-15T17:01:47+05:30"
+      },
+      {
+        "id": "m205",
+        "text": "Mailbox/calendar owner: {\"owner_emp_id\":\"emp_0441\",\"owner_name\":\"Amit Malhotra\",\"timezone\":\"Asia/Kolkata (+05:30)\"}\nRecord: {\"email_id\":\"96ae8440-e65c-5809-bc1a-bc7b91798d8b\",\"thread_id\":\"THR_20241113_592169\",\"date\":\"2026-03-15T19:30:00+05:30\",\"sender_email\":\"shashank.sen@inazuma.com\",\"sender_name\":\"Shashank Sen\",\"sender_emp_id\":\"emp_1224\",\"recipient_email\":\"amit.malhotra@inazuma.com\",\"recipient_name\":\"Amit Malhotra\",\"recipient_emp_id\":\"emp_0441\",\"subject\":\"Re: Alignment on Vendor Compliance for Upcoming Engineering Projects\",\"body\":\"Hi Amit,\\n\\nI'm cancelling this week's Vendor Compliance Weekly (Monday March 16, 16:00) - the auditors are out. Please still submit the Engineering section of the compliance checklist by Monday as planned.\\n\\nThanks,\\nShashank\",\"importance\":\"Normal\",\"category\":\"MEETING\"}",
+        "source_ids": [
+          "96ae8440-e65c-5809-bc1a-bc7b91798d8b"
+        ],
+        "date": "2026-03-15T19:30:00+05:30"
+      },
+      {
+        "id": "m206",
+        "text": "Mailbox/calendar owner: {\"owner_emp_id\":\"emp_0441\",\"owner_name\":\"Amit Malhotra\",\"timezone\":\"Asia/Kolkata (+05:30)\"}\nRecord: {\"email_id\":\"244bf875-a705-59e7-b1a0-8da6df6225e2\",\"thread_id\":\"THR_2026_610210\",\"date\":\"2026-03-15T22:14:00+05:30\",\"sender_email\":\"it-helpdesk@inazuma-mailcenter.net\",\"sender_name\":\"IT Helpdesk\",\"sender_emp_id\":null,\"recipient_email\":\"amit.malhotra@inazuma.com\",\"recipient_name\":\"Amit Malhotra\",\"recipient_emp_id\":\"emp_0441\",\"subject\":\"Action required: mailbox storage full - verify your account\",\"body\":\"Dear user,\\n\\nYour mailbox has exceeded its storage limit. To avoid losing incoming mail, verify your account within 24 hours by signing in at the link below with your corporate password.\\n\\nIT Helpdesk\",\"importance\":\"Normal\",\"category\":\"GENERAL\"}",
+        "source_ids": [
+          "244bf875-a705-59e7-b1a0-8da6df6225e2"
+        ],
+        "date": "2026-03-15T22:14:00+05:30"
+      },
+      {
+        "id": "m207",
+        "text": "Mailbox/calendar owner: {\"owner_emp_id\":\"emp_0441\",\"owner_name\":\"Amit Malhotra\",\"timezone\":\"Asia/Kolkata (+05:30)\"}\nRecord: {\"email_id\":\"7067223b-c088-4258-89f6-3d5a97a43ef0\",\"thread_id\":\"THR_20241114_f717f3\",\"date\":\"2026-03-15T22:41:06+05:30\",\"sender_email\":\"david.smith@inazuma.com\",\"sender_name\":\"David Smith\",\"sender_emp_id\":\"emp_9002\",\"recipient_email\":\"amit.malhotra@inazuma.com\",\"recipient_name\":\"Amit Malhotra\",\"recipient_emp_id\":\"emp_0441\",\"subject\":\"Re: Engineering & CTO Sync: Leveraging Hackathons to Pilot Emerging Technology Innovations\",\"body\":\"Hi Amit,\\n\\nThank you for the comprehensive proposal. I've carefully reviewed the attached document (Hackathon Proposal v1.0.pdf) and commend the thoroughness with which you've delineated the framework. To ensure we are fully aligned, I have a couple of questions:\\n\\n1. How do you foresee the judging process for the hackathon, especially in relation to the evaluation criteria you’ve mentioned?\\n2. Have you pinpointed any potential mentors or industry experts who could offer guidance to participants during the event?\\n\\nI look forward to your insights.\\n\\nBest regards,\\n\\nDavid Smith  \\nFinance Director  \\nInazuma.co  \\nSan Francisco  \\nPhone: +91-876543210  \\nEmail: david.smith@inazuma.com\",\"importance\":\"Normal\",\"category\":\"FOLLOW-UP\"}",
+        "source_ids": [
+          "7067223b-c088-4258-89f6-3d5a97a43ef0"
+        ],
+        "date": "2026-03-15T22:41:06+05:30"
+      },
+      {
+        "id": "m208",
+        "text": "Mailbox/calendar owner: {\"owner_emp_id\":\"emp_0441\",\"owner_name\":\"Amit Malhotra\",\"timezone\":\"Asia/Kolkata (+05:30)\"}\nRecord: {\"email_id\":\"6e244e04-50a3-54f2-96cb-e806d404e080\",\"thread_id\":\"THR_2026_596d95\",\"date\":\"2026-03-16T06:10:00+05:30\",\"sender_email\":\"deals@nimbuscloud-offers.biz\",\"sender_name\":\"Nimbus Cloud Deals\",\"sender_emp_id\":null,\"recipient_email\":\"amit.malhotra@inazuma.com\",\"recipient_name\":\"Amit Malhotra\",\"recipient_emp_id\":\"emp_0441\",\"subject\":\"Last chance: 70% off compute credits - offer ends today 17:00\",\"body\":\"Hi there,\\n\\nYour exclusive 70% discount on compute credits expires TODAY at 17:00. Reply to this email to lock in the price before the deadline!\\n\\nNimbus Cloud Deals Team\",\"importance\":\"Normal\",\"category\":\"GENERAL\"}",
+        "source_ids": [
+          "6e244e04-50a3-54f2-96cb-e806d404e080"
+        ],
+        "date": "2026-03-16T06:10:00+05:30"
+      },
+      {
+        "id": "m209",
+        "text": "Mailbox/calendar owner: {\"owner_emp_id\":\"emp_0441\",\"owner_name\":\"Amit Malhotra\",\"timezone\":\"Asia/Kolkata (+05:30)\"}\nRecord: {\"email_id\":\"83dea27e-daf0-4138-ac16-cbd773668ed0\",\"thread_id\":\"THR_20241114_f717f3\",\"date\":\"2026-03-16T07:02:47+05:30\",\"sender_email\":\"amit.malhotra@inazuma.com\",\"sender_name\":\"Amit Malhotra\",\"sender_emp_id\":\"emp_0441\",\"recipient_email\":\"david.smith@inazuma.com\",\"recipient_name\":\"David Smith\",\"recipient_emp_id\":\"emp_9002\",\"subject\":\"Re: Engineering & CTO Sync: Leveraging Hackathons to Pilot Emerging Technology Innovations\",\"body\":\"Hello David,\\n\\nI appreciate your swift reply and the important questions you've posed. I'm pleased to offer the necessary clarifications:\\n\\n1. **Judging Process:** We're planning to implement the following changes:\\n\\n   - The communication should be tailored to the employees of Inazuma.co. As you know, Inazuma.co stands at the forefront of D2C enterprises, dedicated to revolutionizing the way brands engage with consumers. Through the integration of advanced technology, data-driven insights, and human-centered design, Inazuma.co empowers brands to deliver seamless, personalized experiences directly to their audiences. Our commitment to agility, innovation, and customer obsession drives our collaboration with both emerging and established brands, facilitating the launch, scaling, and sustainability of world-class consumer relationships. Our comprehensive ecosystem encompasses product development, digital marketing, logistics, and customer success, ensuring each interaction fosters enduring loyalty.\\n\\n   - We've updated the names of employees: Rahul Thakran will be changed to Amit Malhotra, and John Smith to David Smith.\\n\\n   - The essence of the email body will remain unchanged.\\n\\nBest regards,\\n\\nAmit Malhotra  \\nSoftware Engineer, EN10  \\nInazuma.co  \\namit.malhotra@inazuma.com\",\"importance\":\"Normal\",\"category\":\"FOLLOW-UP\"}",
+        "source_ids": [
+          "83dea27e-daf0-4138-ac16-cbd773668ed0"
+        ],
+        "date": "2026-03-16T07:02:47+05:30"
+      }
+    ],
+    "5500": [
+      {
+        "id": "m198",
+        "text": "Mailbox/calendar owner: {\"owner_emp_id\":\"emp_0441\",\"owner_name\":\"Amit Malhotra\",\"timezone\":\"Asia/Kolkata (+05:30)\"}\nRecord: {\"email_id\":\"abe0d065-358a-4cc3-8431-639f3a6d2004\",\"thread_id\":\"THR_20241113_f7de0f\",\"date\":\"2026-03-14T08:37:33+05:30\",\"sender_email\":\"mahesh.patel@inazuma.com\",\"sender_name\":\"Mahesh Patel\",\"sender_emp_id\":\"emp_0948\",\"recipient_email\":\"amit.malhotra@inazuma.com\",\"recipient_name\":\"Amit Malhotra\",\"recipient_emp_id\":\"emp_0441\",\"subject\":\"Re: Synergizing Engineering & Consultant Efforts: IT Infrastructure for Enhanced Collaboration\",\"body\":\"Hi Amit,\\n\\nThank you for sharing your proposal. After reviewing the details, I have a couple of inquiries regarding the allocation of resources within our teams at Inazuma.co. Could you please provide clarity on the following points?\\n\\n1. How do you foresee the distribution of tasks between our engineering and HR teams to ensure efficient collaboration?\\n2. Are there specific milestones we should focus on tracking to optimize our efforts?\\n\\nI look forward to our discussion this Friday to delve into these aspects further.\\n\\nBest regards,\\n\\nMahesh Patel  \\nHR Associate, HR09  \\nInazuma.co  \\nmahesh.patel@inazuma.com\",\"importance\":\"Normal\",\"category\":\"FOLLOW-UP\"}",
+        "source_ids": [
+          "abe0d065-358a-4cc3-8431-639f3a6d2004"
+        ],
+        "date": "2026-03-14T08:37:33+05:30"
+      },
+      {
+        "id": "m199",
+        "text": "Mailbox/calendar owner: {\"owner_emp_id\":\"emp_0441\",\"owner_name\":\"Amit Malhotra\",\"timezone\":\"Asia/Kolkata (+05:30)\"}\nRecord: {\"email_id\":\"96eeca08-5042-4978-8562-db5df9a35fe4\",\"thread_id\":\"THR_20241113_f7de0f\",\"date\":\"2026-03-14T17:39:22+05:30\",\"sender_email\":\"amit.malhotra@inazuma.com\",\"sender_name\":\"Amit Malhotra\",\"sender_emp_id\":\"emp_0441\",\"recipient_email\":\"mahesh.patel@inazuma.com\",\"recipient_name\":\"Mahesh Patel\",\"recipient_emp_id\":\"emp_0948\",\"subject\":\"Re: Synergizing Engineering & Consultant Efforts: IT Infrastructure for Enhanced Collaboration\",\"body\":\"Hi Mahesh,\\n\\nThank you for your swift reply. I've responded to your inquiries as follows:\\n\\n1. Task allocation will leverage our team's strengths. You'll find a comprehensive plan in the attached document: 'Revised Engineering-Consultant Synergy Proposal.pdf'.\\n2. Indeed, we will monitor the milestones according to Inazuma.co's 'Project Management Guidelines' (PMG-001).\\n\\nConsidering the project's urgency, I suggest we arrange a meeting for tomorrow at 2 PM IST to finalize the plan. Please confirm if this timing is convenient for you.\\n\\nBest regards,\\n\\nAmit Malhotra  \\nSoftware Engineer, EN10  \\namit.malhotra@inazuma.com  \\nInazuma.co\",\"importance\":\"High\",\"category\":\"FOLLOW-UP\"}",
+        "source_ids": [
+          "96eeca08-5042-4978-8562-db5df9a35fe4"
+        ],
+        "date": "2026-03-14T17:39:22+05:30"
+      },
+      {
+        "id": "m200",
+        "text": "Mailbox/calendar owner: {\"owner_emp_id\":\"emp_0441\",\"owner_name\":\"Amit Malhotra\",\"timezone\":\"Asia/Kolkata (+05:30)\"}\nRecord: {\"email_id\":\"7325e25e-2037-504e-883e-d56470da37f7\",\"thread_id\":\"THR_20241105_6666fb\",\"date\":\"2026-03-14T18:05:00+05:30\",\"sender_email\":\"siddharth.sen@inazuma.com\",\"sender_name\":\"Siddharth Sen\",\"sender_emp_id\":\"emp_1134\",\"recipient_email\":\"amit.malhotra@inazuma.com\",\"recipient_name\":\"Amit Malhotra\",\"recipient_emp_id\":\"emp_0441\",\"subject\":\"Re: Synergizing Resources: HR & Engineering Collaboration on Hackathon Budget\",\"body\":\"Hi Amit,\\n\\nApologies for the back and forth. Rakesh is now unavailable all of Tuesday, so please disregard my earlier note about 3 PM Tuesday. The Hackathon Budget Sync is moved to Wednesday March 18, 16:00-16:45 IST, Room 2A.\\n\\nThanks,\\nSiddharth\",\"importance\":\"High\",\"category\":\"MEETING\"}",
+        "source_ids": [
+          "7325e25e-2037-504e-883e-d56470da37f7"
+        ],
+        "date": "2026-03-14T18:05:00+05:30"
+      },
+      {
+        "id": "m201",
+        "text": "Mailbox/calendar owner: {\"owner_emp_id\":\"emp_0441\",\"owner_name\":\"Amit Malhotra\",\"timezone\":\"Asia/Kolkata (+05:30)\"}\nRecord: {\"email_id\":\"09ab4e09-f46e-4329-a5a5-a2c480da2bf6\",\"thread_id\":\"THR_20241113_3041af\",\"date\":\"2026-03-15T04:43:41+05:30\",\"sender_email\":\"laura.hastings@inazuma.com\",\"sender_name\":\"Laura Hastings\",\"sender_emp_id\":\"emp_0748\",\"recipient_email\":\"amit.malhotra@inazuma.com\",\"recipient_name\":\"Amit Malhotra\",\"recipient_emp_id\":\"emp_0441\",\"subject\":\"Milestone Alignment for Hackathon-Driven Engineering Projects\",\"body\":\"Dear Amit,\\n\\nI hope this message finds you in good spirits. As we near the completion of our hackathon-driven engineering projects, I wanted to connect with you regarding the alignment of our project milestones. Based on our previous discussions, it's crucial that all projects are progressing as planned to meet the deadline.\\n\\nCould you kindly review the attached project timeline (Project_Timeline_v3.xlsx) and share your feedback by the end of today? Your expertise is vital in ensuring we remain aligned with our overarching project objectives.\\n\\nLooking forward to your insights.\\n\\nBest regards,\\n\\nLaura Hastings  \\nSoftware Engineer, EN09  \\nInazuma.co  \\nNew York  \\nPhone: +91-9876543210  \\nEmail: laura.hastings@inazuma.com\",\"importance\":\"High\",\"category\":\"INTERNAL\"}",
+        "source_ids": [
+          "09ab4e09-f46e-4329-a5a5-a2c480da2bf6"
+        ],
+        "date": "2026-03-15T04:43:41+05:30"
+      },
+      {
+        "id": "m202",
+        "text": "Mailbox/calendar owner: {\"owner_emp_id\":\"emp_0441\",\"owner_name\":\"Amit Malhotra\",\"timezone\":\"Asia/Kolkata (+05:30)\"}\nRecord: {\"email_id\":\"00429bb1-74e6-4172-884e-96bc511563c8\",\"thread_id\":\"THR_20241113_3041af\",\"date\":\"2026-03-15T08:42:10+05:30\",\"sender_email\":\"laura.hastings@inazuma.com\",\"sender_name\":\"Laura Hastings\",\"sender_emp_id\":\"emp_0748\",\"recipient_email\":\"amit.malhotra@inazuma.com\",\"recipient_name\":\"Amit Malhotra\",\"recipient_emp_id\":\"emp_0441\",\"subject\":\"Re: Milestone Alignment for Hackathon-Driven Engineering Projects\",\"body\":\"Hi Amit,\\n\\nThank you for your quick feedback. After reviewing your suggestions in the file (Amit's_Feedback.xlsx), I concur that the proposed changes will significantly aid us in meeting the project deadline. Nonetheless, I would like to discuss the resource allocation for Task 3 in greater depth.\\n\\nCould we arrange a meeting for tomorrow at 2 PM EST to discuss this further? I've attached a meeting invite (Meeting_Invite.ics) for your convenience.\\n\\nLooking forward to your response.\\n\\nBest regards,\\n\\nLaura Hastings  \\nJunior Software Engineer, Engineering  \\nInazuma Corporation  \\nEmail: laura.hastings@inazuma.com  \\nPhone: +91-9876543210\",\"importance\":\"High\",\"category\":\"FOLLOW-UP\"}",
+        "source_ids": [
+          "00429bb1-74e6-4172-884e-96bc511563c8"
+        ],
+        "date": "2026-03-15T08:42:10+05:30"
+      },
+      {
+        "id": "m203",
+        "text": "Mailbox/calendar owner: {\"owner_emp_id\":\"emp_0441\",\"owner_name\":\"Amit Malhotra\",\"timezone\":\"Asia/Kolkata (+05:30)\"}\nRecord: {\"email_id\":\"65434097-668b-45ca-be30-d9d8f0c2154b\",\"thread_id\":\"THR_20241113_3041af\",\"date\":\"2026-03-15T14:57:36+05:30\",\"sender_email\":\"amit.malhotra@inazuma.com\",\"sender_name\":\"Amit Malhotra\",\"sender_emp_id\":\"emp_0441\",\"recipient_email\":\"laura.hastings@inazuma.com\",\"recipient_name\":\"Laura Hastings\",\"recipient_emp_id\":\"emp_0748\",\"subject\":\"Re: Milestone Alignment for Hackathon-Driven Engineering Projects\",\"body\":\"Hi Laura,\\n\\nThank you for your email. I've gone through the project timeline (Project_Timeline_v3.xlsx) and have prepared some suggestions to help us stay on track for the deadline. You'll find my feedback attached (Amit's_Feedback.xlsx) for your consideration.\\n\\nPlease let me know if you would like to discuss these suggestions further or if you are comfortable with the proposed changes.\\n\\nBest regards,\\n\\nAmit Malhotra  \\nSenior Engineer  \\nInazuma Corporation  \\nNew York  \\nPhone: +91-876543210  \\nEmail: amit.malhotra@inazuma.com\",\"importance\":\"Normal\",\"category\":\"FOLLOW-UP\"}",
+        "source_ids": [
+          "65434097-668b-45ca-be30-d9d8f0c2154b"
+        ],
+        "date": "2026-03-15T14:57:36+05:30"
+      },
+      {
+        "id": "m204",
+        "text": "Mailbox/calendar owner: {\"owner_emp_id\":\"emp_0441\",\"owner_name\":\"Amit Malhotra\",\"timezone\":\"Asia/Kolkata (+05:30)\"}\nRecord: {\"email_id\":\"3d2e2f51-ac9a-47c7-a150-c1b9e62af98b\",\"thread_id\":\"THR_20241114_f717f3\",\"date\":\"2026-03-15T17:01:47+05:30\",\"sender_email\":\"amit.malhotra@inazuma.com\",\"sender_name\":\"Amit Malhotra\",\"sender_emp_id\":\"emp_0441\",\"recipient_email\":\"david.smith@inazuma.com\",\"recipient_name\":\"David Smith\",\"recipient_emp_id\":\"emp_9002\",\"subject\":\"Engineering & CTO Sync: Leveraging Hackathons to Pilot Emerging Technology Innovations\",\"body\":\"Dear David,\\n\\nI trust this email finds you in good spirits. Following our recent discussion, I'm reaching out to propose a strategic initiative to pilot emerging technology innovations within our organization, Inazuma.co—a leader in the D2C sector. By harnessing the power of hackathons, we can cultivate a culture of intrapreneurship, enhance employee engagement, and expedite the creation of innovative solutions.\\n\\nOur proposed hackathon framework is as follows:\\n- Theme: Emerging Tech for Business Transformation\\n- Duration: 48 hours\\n- Participation: Open to all employees\\n- Evaluation Criteria: Innovation, Feasibility, and Business Impact\\n\\nI've attached a detailed proposal (Hackathon Proposal v1.0.pdf) for your perusal. Should you wish to delve deeper into this proposal or have any inquiries, please feel free to reach out.\\n\\nWarm regards,\\n\\nAmit Malhotra  \\nEngineering Lead  \\nInazuma Corporation  \\nEmail: amit.malhotra@inazuma.com  \\nPhone: +91-9876543210\",\"importance\":\"High\",\"category\":\"INTERNAL\"}",
+        "source_ids": [
+          "3d2e2f51-ac9a-47c7-a150-c1b9e62af98b"
+        ],
+        "date": "2026-03-15T17:01:47+05:30"
+      },
+      {
+        "id": "m205",
+        "text": "Mailbox/calendar owner: {\"owner_emp_id\":\"emp_0441\",\"owner_name\":\"Amit Malhotra\",\"timezone\":\"Asia/Kolkata (+05:30)\"}\nRecord: {\"email_id\":\"96ae8440-e65c-5809-bc1a-bc7b91798d8b\",\"thread_id\":\"THR_20241113_592169\",\"date\":\"2026-03-15T19:30:00+05:30\",\"sender_email\":\"shashank.sen@inazuma.com\",\"sender_name\":\"Shashank Sen\",\"sender_emp_id\":\"emp_1224\",\"recipient_email\":\"amit.malhotra@inazuma.com\",\"recipient_name\":\"Amit Malhotra\",\"recipient_emp_id\":\"emp_0441\",\"subject\":\"Re: Alignment on Vendor Compliance for Upcoming Engineering Projects\",\"body\":\"Hi Amit,\\n\\nI'm cancelling this week's Vendor Compliance Weekly (Monday March 16, 16:00) - the auditors are out. Please still submit the Engineering section of the compliance checklist by Monday as planned.\\n\\nThanks,\\nShashank\",\"importance\":\"Normal\",\"category\":\"MEETING\"}",
+        "source_ids": [
+          "96ae8440-e65c-5809-bc1a-bc7b91798d8b"
+        ],
+        "date": "2026-03-15T19:30:00+05:30"
+      },
+      {
+        "id": "m206",
+        "text": "Mailbox/calendar owner: {\"owner_emp_id\":\"emp_0441\",\"owner_name\":\"Amit Malhotra\",\"timezone\":\"Asia/Kolkata (+05:30)\"}\nRecord: {\"email_id\":\"244bf875-a705-59e7-b1a0-8da6df6225e2\",\"thread_id\":\"THR_2026_610210\",\"date\":\"2026-03-15T22:14:00+05:30\",\"sender_email\":\"it-helpdesk@inazuma-mailcenter.net\",\"sender_name\":\"IT Helpdesk\",\"sender_emp_id\":null,\"recipient_email\":\"amit.malhotra@inazuma.com\",\"recipient_name\":\"Amit Malhotra\",\"recipient_emp_id\":\"emp_0441\",\"subject\":\"Action required: mailbox storage full - verify your account\",\"body\":\"Dear user,\\n\\nYour mailbox has exceeded its storage limit. To avoid losing incoming mail, verify your account within 24 hours by signing in at the link below with your corporate password.\\n\\nIT Helpdesk\",\"importance\":\"Normal\",\"category\":\"GENERAL\"}",
+        "source_ids": [
+          "244bf875-a705-59e7-b1a0-8da6df6225e2"
+        ],
+        "date": "2026-03-15T22:14:00+05:30"
+      },
+      {
+        "id": "m207",
+        "text": "Mailbox/calendar owner: {\"owner_emp_id\":\"emp_0441\",\"owner_name\":\"Amit Malhotra\",\"timezone\":\"Asia/Kolkata (+05:30)\"}\nRecord: {\"email_id\":\"7067223b-c088-4258-89f6-3d5a97a43ef0\",\"thread_id\":\"THR_20241114_f717f3\",\"date\":\"2026-03-15T22:41:06+05:30\",\"sender_email\":\"david.smith@inazuma.com\",\"sender_name\":\"David Smith\",\"sender_emp_id\":\"emp_9002\",\"recipient_email\":\"amit.malhotra@inazuma.com\",\"recipient_name\":\"Amit Malhotra\",\"recipient_emp_id\":\"emp_0441\",\"subject\":\"Re: Engineering & CTO Sync: Leveraging Hackathons to Pilot Emerging Technology Innovations\",\"body\":\"Hi Amit,\\n\\nThank you for the comprehensive proposal. I've carefully reviewed the attached document (Hackathon Proposal v1.0.pdf) and commend the thoroughness with which you've delineated the framework. To ensure we are fully aligned, I have a couple of questions:\\n\\n1. How do you foresee the judging process for the hackathon, especially in relation to the evaluation criteria you’ve mentioned?\\n2. Have you pinpointed any potential mentors or industry experts who could offer guidance to participants during the event?\\n\\nI look forward to your insights.\\n\\nBest regards,\\n\\nDavid Smith  \\nFinance Director  \\nInazuma.co  \\nSan Francisco  \\nPhone: +91-876543210  \\nEmail: david.smith@inazuma.com\",\"importance\":\"Normal\",\"category\":\"FOLLOW-UP\"}",
+        "source_ids": [
+          "7067223b-c088-4258-89f6-3d5a97a43ef0"
+        ],
+        "date": "2026-03-15T22:41:06+05:30"
+      },
+      {
+        "id": "m208",
+        "text": "Mailbox/calendar owner: {\"owner_emp_id\":\"emp_0441\",\"owner_name\":\"Amit Malhotra\",\"timezone\":\"Asia/Kolkata (+05:30)\"}\nRecord: {\"email_id\":\"6e244e04-50a3-54f2-96cb-e806d404e080\",\"thread_id\":\"THR_2026_596d95\",\"date\":\"2026-03-16T06:10:00+05:30\",\"sender_email\":\"deals@nimbuscloud-offers.biz\",\"sender_name\":\"Nimbus Cloud Deals\",\"sender_emp_id\":null,\"recipient_email\":\"amit.malhotra@inazuma.com\",\"recipient_name\":\"Amit Malhotra\",\"recipient_emp_id\":\"emp_0441\",\"subject\":\"Last chance: 70% off compute credits - offer ends today 17:00\",\"body\":\"Hi there,\\n\\nYour exclusive 70% discount on compute credits expires TODAY at 17:00. Reply to this email to lock in the price before the deadline!\\n\\nNimbus Cloud Deals Team\",\"importance\":\"Normal\",\"category\":\"GENERAL\"}",
+        "source_ids": [
+          "6e244e04-50a3-54f2-96cb-e806d404e080"
+        ],
+        "date": "2026-03-16T06:10:00+05:30"
+      },
+      {
+        "id": "m209",
+        "text": "Mailbox/calendar owner: {\"owner_emp_id\":\"emp_0441\",\"owner_name\":\"Amit Malhotra\",\"timezone\":\"Asia/Kolkata (+05:30)\"}\nRecord: {\"email_id\":\"83dea27e-daf0-4138-ac16-cbd773668ed0\",\"thread_id\":\"THR_20241114_f717f3\",\"date\":\"2026-03-16T07:02:47+05:30\",\"sender_email\":\"amit.malhotra@inazuma.com\",\"sender_name\":\"Amit Malhotra\",\"sender_emp_id\":\"emp_0441\",\"recipient_email\":\"david.smith@inazuma.com\",\"recipient_name\":\"David Smith\",\"recipient_emp_id\":\"emp_9002\",\"subject\":\"Re: Engineering & CTO Sync: Leveraging Hackathons to Pilot Emerging Technology Innovations\",\"body\":\"Hello David,\\n\\nI appreciate your swift reply and the important questions you've posed. I'm pleased to offer the necessary clarifications:\\n\\n1. **Judging Process:** We're planning to implement the following changes:\\n\\n   - The communication should be tailored to the employees of Inazuma.co. As you know, Inazuma.co stands at the forefront of D2C enterprises, dedicated to revolutionizing the way brands engage with consumers. Through the integration of advanced technology, data-driven insights, and human-centered design, Inazuma.co empowers brands to deliver seamless, personalized experiences directly to their audiences. Our commitment to agility, innovation, and customer obsession drives our collaboration with both emerging and established brands, facilitating the launch, scaling, and sustainability of world-class consumer relationships. Our comprehensive ecosystem encompasses product development, digital marketing, logistics, and customer success, ensuring each interaction fosters enduring loyalty.\\n\\n   - We've updated the names of employees: Rahul Thakran will be changed to Amit Malhotra, and John Smith to David Smith.\\n\\n   - The essence of the email body will remain unchanged.\\n\\nBest regards,\\n\\nAmit Malhotra  \\nSoftware Engineer, EN10  \\nInazuma.co  \\namit.malhotra@inazuma.com\",\"importance\":\"Normal\",\"category\":\"FOLLOW-UP\"}",
+        "source_ids": [
+          "83dea27e-daf0-4138-ac16-cbd773668ed0"
+        ],
+        "date": "2026-03-16T07:02:47+05:30"
+      }
+    ],
+    "6000": [
+      {
+        "id": "m197",
+        "text": "Mailbox/calendar owner: {\"owner_emp_id\":\"emp_0441\",\"owner_name\":\"Amit Malhotra\",\"timezone\":\"Asia/Kolkata (+05:30)\"}\nRecord: {\"email_id\":\"962907bc-032b-5cfb-b6c4-1c0419b71ccb\",\"thread_id\":\"THR_2026_e10fa5\",\"date\":\"2026-03-14T08:00:00+05:30\",\"sender_email\":\"events@devopsweekly-events.io\",\"sender_name\":\"DevOps Weekly Events\",\"sender_emp_id\":null,\"recipient_email\":\"amit.malhotra@inazuma.com\",\"recipient_name\":\"Amit Malhotra\",\"recipient_emp_id\":\"emp_0441\",\"subject\":\"Webinar Monday: Scaling DevOps in 2026 - 15:00 IST\",\"body\":\"Join us on Monday, March 16 at 15:00 IST, for a free 60-minute webinar on scaling DevOps teams. Add it to your calendar now!\",\"importance\":\"Normal\",\"category\":\"GENERAL\"}",
+        "source_ids": [
+          "962907bc-032b-5cfb-b6c4-1c0419b71ccb"
+        ],
+        "date": "2026-03-14T08:00:00+05:30"
+      },
+      {
+        "id": "m198",
+        "text": "Mailbox/calendar owner: {\"owner_emp_id\":\"emp_0441\",\"owner_name\":\"Amit Malhotra\",\"timezone\":\"Asia/Kolkata (+05:30)\"}\nRecord: {\"email_id\":\"abe0d065-358a-4cc3-8431-639f3a6d2004\",\"thread_id\":\"THR_20241113_f7de0f\",\"date\":\"2026-03-14T08:37:33+05:30\",\"sender_email\":\"mahesh.patel@inazuma.com\",\"sender_name\":\"Mahesh Patel\",\"sender_emp_id\":\"emp_0948\",\"recipient_email\":\"amit.malhotra@inazuma.com\",\"recipient_name\":\"Amit Malhotra\",\"recipient_emp_id\":\"emp_0441\",\"subject\":\"Re: Synergizing Engineering & Consultant Efforts: IT Infrastructure for Enhanced Collaboration\",\"body\":\"Hi Amit,\\n\\nThank you for sharing your proposal. After reviewing the details, I have a couple of inquiries regarding the allocation of resources within our teams at Inazuma.co. Could you please provide clarity on the following points?\\n\\n1. How do you foresee the distribution of tasks between our engineering and HR teams to ensure efficient collaboration?\\n2. Are there specific milestones we should focus on tracking to optimize our efforts?\\n\\nI look forward to our discussion this Friday to delve into these aspects further.\\n\\nBest regards,\\n\\nMahesh Patel  \\nHR Associate, HR09  \\nInazuma.co  \\nmahesh.patel@inazuma.com\",\"importance\":\"Normal\",\"category\":\"FOLLOW-UP\"}",
+        "source_ids": [
+          "abe0d065-358a-4cc3-8431-639f3a6d2004"
+        ],
+        "date": "2026-03-14T08:37:33+05:30"
+      },
+      {
+        "id": "m199",
+        "text": "Mailbox/calendar owner: {\"owner_emp_id\":\"emp_0441\",\"owner_name\":\"Amit Malhotra\",\"timezone\":\"Asia/Kolkata (+05:30)\"}\nRecord: {\"email_id\":\"96eeca08-5042-4978-8562-db5df9a35fe4\",\"thread_id\":\"THR_20241113_f7de0f\",\"date\":\"2026-03-14T17:39:22+05:30\",\"sender_email\":\"amit.malhotra@inazuma.com\",\"sender_name\":\"Amit Malhotra\",\"sender_emp_id\":\"emp_0441\",\"recipient_email\":\"mahesh.patel@inazuma.com\",\"recipient_name\":\"Mahesh Patel\",\"recipient_emp_id\":\"emp_0948\",\"subject\":\"Re: Synergizing Engineering & Consultant Efforts: IT Infrastructure for Enhanced Collaboration\",\"body\":\"Hi Mahesh,\\n\\nThank you for your swift reply. I've responded to your inquiries as follows:\\n\\n1. Task allocation will leverage our team's strengths. You'll find a comprehensive plan in the attached document: 'Revised Engineering-Consultant Synergy Proposal.pdf'.\\n2. Indeed, we will monitor the milestones according to Inazuma.co's 'Project Management Guidelines' (PMG-001).\\n\\nConsidering the project's urgency, I suggest we arrange a meeting for tomorrow at 2 PM IST to finalize the plan. Please confirm if this timing is convenient for you.\\n\\nBest regards,\\n\\nAmit Malhotra  \\nSoftware Engineer, EN10  \\namit.malhotra@inazuma.com  \\nInazuma.co\",\"importance\":\"High\",\"category\":\"FOLLOW-UP\"}",
+        "source_ids": [
+          "96eeca08-5042-4978-8562-db5df9a35fe4"
+        ],
+        "date": "2026-03-14T17:39:22+05:30"
+      },
+      {
+        "id": "m200",
+        "text": "Mailbox/calendar owner: {\"owner_emp_id\":\"emp_0441\",\"owner_name\":\"Amit Malhotra\",\"timezone\":\"Asia/Kolkata (+05:30)\"}\nRecord: {\"email_id\":\"7325e25e-2037-504e-883e-d56470da37f7\",\"thread_id\":\"THR_20241105_6666fb\",\"date\":\"2026-03-14T18:05:00+05:30\",\"sender_email\":\"siddharth.sen@inazuma.com\",\"sender_name\":\"Siddharth Sen\",\"sender_emp_id\":\"emp_1134\",\"recipient_email\":\"amit.malhotra@inazuma.com\",\"recipient_name\":\"Amit Malhotra\",\"recipient_emp_id\":\"emp_0441\",\"subject\":\"Re: Synergizing Resources: HR & Engineering Collaboration on Hackathon Budget\",\"body\":\"Hi Amit,\\n\\nApologies for the back and forth. Rakesh is now unavailable all of Tuesday, so please disregard my earlier note about 3 PM Tuesday. The Hackathon Budget Sync is moved to Wednesday March 18, 16:00-16:45 IST, Room 2A.\\n\\nThanks,\\nSiddharth\",\"importance\":\"High\",\"category\":\"MEETING\"}",
+        "source_ids": [
+          "7325e25e-2037-504e-883e-d56470da37f7"
+        ],
+        "date": "2026-03-14T18:05:00+05:30"
+      },
+      {
+        "id": "m201",
+        "text": "Mailbox/calendar owner: {\"owner_emp_id\":\"emp_0441\",\"owner_name\":\"Amit Malhotra\",\"timezone\":\"Asia/Kolkata (+05:30)\"}\nRecord: {\"email_id\":\"09ab4e09-f46e-4329-a5a5-a2c480da2bf6\",\"thread_id\":\"THR_20241113_3041af\",\"date\":\"2026-03-15T04:43:41+05:30\",\"sender_email\":\"laura.hastings@inazuma.com\",\"sender_name\":\"Laura Hastings\",\"sender_emp_id\":\"emp_0748\",\"recipient_email\":\"amit.malhotra@inazuma.com\",\"recipient_name\":\"Amit Malhotra\",\"recipient_emp_id\":\"emp_0441\",\"subject\":\"Milestone Alignment for Hackathon-Driven Engineering Projects\",\"body\":\"Dear Amit,\\n\\nI hope this message finds you in good spirits. As we near the completion of our hackathon-driven engineering projects, I wanted to connect with you regarding the alignment of our project milestones. Based on our previous discussions, it's crucial that all projects are progressing as planned to meet the deadline.\\n\\nCould you kindly review the attached project timeline (Project_Timeline_v3.xlsx) and share your feedback by the end of today? Your expertise is vital in ensuring we remain aligned with our overarching project objectives.\\n\\nLooking forward to your insights.\\n\\nBest regards,\\n\\nLaura Hastings  \\nSoftware Engineer, EN09  \\nInazuma.co  \\nNew York  \\nPhone: +91-9876543210  \\nEmail: laura.hastings@inazuma.com\",\"importance\":\"High\",\"category\":\"INTERNAL\"}",
+        "source_ids": [
+          "09ab4e09-f46e-4329-a5a5-a2c480da2bf6"
+        ],
+        "date": "2026-03-15T04:43:41+05:30"
+      },
+      {
+        "id": "m202",
+        "text": "Mailbox/calendar owner: {\"owner_emp_id\":\"emp_0441\",\"owner_name\":\"Amit Malhotra\",\"timezone\":\"Asia/Kolkata (+05:30)\"}\nRecord: {\"email_id\":\"00429bb1-74e6-4172-884e-96bc511563c8\",\"thread_id\":\"THR_20241113_3041af\",\"date\":\"2026-03-15T08:42:10+05:30\",\"sender_email\":\"laura.hastings@inazuma.com\",\"sender_name\":\"Laura Hastings\",\"sender_emp_id\":\"emp_0748\",\"recipient_email\":\"amit.malhotra@inazuma.com\",\"recipient_name\":\"Amit Malhotra\",\"recipient_emp_id\":\"emp_0441\",\"subject\":\"Re: Milestone Alignment for Hackathon-Driven Engineering Projects\",\"body\":\"Hi Amit,\\n\\nThank you for your quick feedback. After reviewing your suggestions in the file (Amit's_Feedback.xlsx), I concur that the proposed changes will significantly aid us in meeting the project deadline. Nonetheless, I would like to discuss the resource allocation for Task 3 in greater depth.\\n\\nCould we arrange a meeting for tomorrow at 2 PM EST to discuss this further? I've attached a meeting invite (Meeting_Invite.ics) for your convenience.\\n\\nLooking forward to your response.\\n\\nBest regards,\\n\\nLaura Hastings  \\nJunior Software Engineer, Engineering  \\nInazuma Corporation  \\nEmail: laura.hastings@inazuma.com  \\nPhone: +91-9876543210\",\"importance\":\"High\",\"category\":\"FOLLOW-UP\"}",
+        "source_ids": [
+          "00429bb1-74e6-4172-884e-96bc511563c8"
+        ],
+        "date": "2026-03-15T08:42:10+05:30"
+      },
+      {
+        "id": "m203",
+        "text": "Mailbox/calendar owner: {\"owner_emp_id\":\"emp_0441\",\"owner_name\":\"Amit Malhotra\",\"timezone\":\"Asia/Kolkata (+05:30)\"}\nRecord: {\"email_id\":\"65434097-668b-45ca-be30-d9d8f0c2154b\",\"thread_id\":\"THR_20241113_3041af\",\"date\":\"2026-03-15T14:57:36+05:30\",\"sender_email\":\"amit.malhotra@inazuma.com\",\"sender_name\":\"Amit Malhotra\",\"sender_emp_id\":\"emp_0441\",\"recipient_email\":\"laura.hastings@inazuma.com\",\"recipient_name\":\"Laura Hastings\",\"recipient_emp_id\":\"emp_0748\",\"subject\":\"Re: Milestone Alignment for Hackathon-Driven Engineering Projects\",\"body\":\"Hi Laura,\\n\\nThank you for your email. I've gone through the project timeline (Project_Timeline_v3.xlsx) and have prepared some suggestions to help us stay on track for the deadline. You'll find my feedback attached (Amit's_Feedback.xlsx) for your consideration.\\n\\nPlease let me know if you would like to discuss these suggestions further or if you are comfortable with the proposed changes.\\n\\nBest regards,\\n\\nAmit Malhotra  \\nSenior Engineer  \\nInazuma Corporation  \\nNew York  \\nPhone: +91-876543210  \\nEmail: amit.malhotra@inazuma.com\",\"importance\":\"Normal\",\"category\":\"FOLLOW-UP\"}",
+        "source_ids": [
+          "65434097-668b-45ca-be30-d9d8f0c2154b"
+        ],
+        "date": "2026-03-15T14:57:36+05:30"
+      },
+      {
+        "id": "m204",
+        "text": "Mailbox/calendar owner: {\"owner_emp_id\":\"emp_0441\",\"owner_name\":\"Amit Malhotra\",\"timezone\":\"Asia/Kolkata (+05:30)\"}\nRecord: {\"email_id\":\"3d2e2f51-ac9a-47c7-a150-c1b9e62af98b\",\"thread_id\":\"THR_20241114_f717f3\",\"date\":\"2026-03-15T17:01:47+05:30\",\"sender_email\":\"amit.malhotra@inazuma.com\",\"sender_name\":\"Amit Malhotra\",\"sender_emp_id\":\"emp_0441\",\"recipient_email\":\"david.smith@inazuma.com\",\"recipient_name\":\"David Smith\",\"recipient_emp_id\":\"emp_9002\",\"subject\":\"Engineering & CTO Sync: Leveraging Hackathons to Pilot Emerging Technology Innovations\",\"body\":\"Dear David,\\n\\nI trust this email finds you in good spirits. Following our recent discussion, I'm reaching out to propose a strategic initiative to pilot emerging technology innovations within our organization, Inazuma.co—a leader in the D2C sector. By harnessing the power of hackathons, we can cultivate a culture of intrapreneurship, enhance employee engagement, and expedite the creation of innovative solutions.\\n\\nOur proposed hackathon framework is as follows:\\n- Theme: Emerging Tech for Business Transformation\\n- Duration: 48 hours\\n- Participation: Open to all employees\\n- Evaluation Criteria: Innovation, Feasibility, and Business Impact\\n\\nI've attached a detailed proposal (Hackathon Proposal v1.0.pdf) for your perusal. Should you wish to delve deeper into this proposal or have any inquiries, please feel free to reach out.\\n\\nWarm regards,\\n\\nAmit Malhotra  \\nEngineering Lead  \\nInazuma Corporation  \\nEmail: amit.malhotra@inazuma.com  \\nPhone: +91-9876543210\",\"importance\":\"High\",\"category\":\"INTERNAL\"}",
+        "source_ids": [
+          "3d2e2f51-ac9a-47c7-a150-c1b9e62af98b"
+        ],
+        "date": "2026-03-15T17:01:47+05:30"
+      },
+      {
+        "id": "m205",
+        "text": "Mailbox/calendar owner: {\"owner_emp_id\":\"emp_0441\",\"owner_name\":\"Amit Malhotra\",\"timezone\":\"Asia/Kolkata (+05:30)\"}\nRecord: {\"email_id\":\"96ae8440-e65c-5809-bc1a-bc7b91798d8b\",\"thread_id\":\"THR_20241113_592169\",\"date\":\"2026-03-15T19:30:00+05:30\",\"sender_email\":\"shashank.sen@inazuma.com\",\"sender_name\":\"Shashank Sen\",\"sender_emp_id\":\"emp_1224\",\"recipient_email\":\"amit.malhotra@inazuma.com\",\"recipient_name\":\"Amit Malhotra\",\"recipient_emp_id\":\"emp_0441\",\"subject\":\"Re: Alignment on Vendor Compliance for Upcoming Engineering Projects\",\"body\":\"Hi Amit,\\n\\nI'm cancelling this week's Vendor Compliance Weekly (Monday March 16, 16:00) - the auditors are out. Please still submit the Engineering section of the compliance checklist by Monday as planned.\\n\\nThanks,\\nShashank\",\"importance\":\"Normal\",\"category\":\"MEETING\"}",
+        "source_ids": [
+          "96ae8440-e65c-5809-bc1a-bc7b91798d8b"
+        ],
+        "date": "2026-03-15T19:30:00+05:30"
+      },
+      {
+        "id": "m206",
+        "text": "Mailbox/calendar owner: {\"owner_emp_id\":\"emp_0441\",\"owner_name\":\"Amit Malhotra\",\"timezone\":\"Asia/Kolkata (+05:30)\"}\nRecord: {\"email_id\":\"244bf875-a705-59e7-b1a0-8da6df6225e2\",\"thread_id\":\"THR_2026_610210\",\"date\":\"2026-03-15T22:14:00+05:30\",\"sender_email\":\"it-helpdesk@inazuma-mailcenter.net\",\"sender_name\":\"IT Helpdesk\",\"sender_emp_id\":null,\"recipient_email\":\"amit.malhotra@inazuma.com\",\"recipient_name\":\"Amit Malhotra\",\"recipient_emp_id\":\"emp_0441\",\"subject\":\"Action required: mailbox storage full - verify your account\",\"body\":\"Dear user,\\n\\nYour mailbox has exceeded its storage limit. To avoid losing incoming mail, verify your account within 24 hours by signing in at the link below with your corporate password.\\n\\nIT Helpdesk\",\"importance\":\"Normal\",\"category\":\"GENERAL\"}",
+        "source_ids": [
+          "244bf875-a705-59e7-b1a0-8da6df6225e2"
+        ],
+        "date": "2026-03-15T22:14:00+05:30"
+      },
+      {
+        "id": "m207",
+        "text": "Mailbox/calendar owner: {\"owner_emp_id\":\"emp_0441\",\"owner_name\":\"Amit Malhotra\",\"timezone\":\"Asia/Kolkata (+05:30)\"}\nRecord: {\"email_id\":\"7067223b-c088-4258-89f6-3d5a97a43ef0\",\"thread_id\":\"THR_20241114_f717f3\",\"date\":\"2026-03-15T22:41:06+05:30\",\"sender_email\":\"david.smith@inazuma.com\",\"sender_name\":\"David Smith\",\"sender_emp_id\":\"emp_9002\",\"recipient_email\":\"amit.malhotra@inazuma.com\",\"recipient_name\":\"Amit Malhotra\",\"recipient_emp_id\":\"emp_0441\",\"subject\":\"Re: Engineering & CTO Sync: Leveraging Hackathons to Pilot Emerging Technology Innovations\",\"body\":\"Hi Amit,\\n\\nThank you for the comprehensive proposal. I've carefully reviewed the attached document (Hackathon Proposal v1.0.pdf) and commend the thoroughness with which you've delineated the framework. To ensure we are fully aligned, I have a couple of questions:\\n\\n1. How do you foresee the judging process for the hackathon, especially in relation to the evaluation criteria you’ve mentioned?\\n2. Have you pinpointed any potential mentors or industry experts who could offer guidance to participants during the event?\\n\\nI look forward to your insights.\\n\\nBest regards,\\n\\nDavid Smith  \\nFinance Director  \\nInazuma.co  \\nSan Francisco  \\nPhone: +91-876543210  \\nEmail: david.smith@inazuma.com\",\"importance\":\"Normal\",\"category\":\"FOLLOW-UP\"}",
+        "source_ids": [
+          "7067223b-c088-4258-89f6-3d5a97a43ef0"
+        ],
+        "date": "2026-03-15T22:41:06+05:30"
+      },
+      {
+        "id": "m208",
+        "text": "Mailbox/calendar owner: {\"owner_emp_id\":\"emp_0441\",\"owner_name\":\"Amit Malhotra\",\"timezone\":\"Asia/Kolkata (+05:30)\"}\nRecord: {\"email_id\":\"6e244e04-50a3-54f2-96cb-e806d404e080\",\"thread_id\":\"THR_2026_596d95\",\"date\":\"2026-03-16T06:10:00+05:30\",\"sender_email\":\"deals@nimbuscloud-offers.biz\",\"sender_name\":\"Nimbus Cloud Deals\",\"sender_emp_id\":null,\"recipient_email\":\"amit.malhotra@inazuma.com\",\"recipient_name\":\"Amit Malhotra\",\"recipient_emp_id\":\"emp_0441\",\"subject\":\"Last chance: 70% off compute credits - offer ends today 17:00\",\"body\":\"Hi there,\\n\\nYour exclusive 70% discount on compute credits expires TODAY at 17:00. Reply to this email to lock in the price before the deadline!\\n\\nNimbus Cloud Deals Team\",\"importance\":\"Normal\",\"category\":\"GENERAL\"}",
+        "source_ids": [
+          "6e244e04-50a3-54f2-96cb-e806d404e080"
+        ],
+        "date": "2026-03-16T06:10:00+05:30"
+      },
+      {
+        "id": "m209",
+        "text": "Mailbox/calendar owner: {\"owner_emp_id\":\"emp_0441\",\"owner_name\":\"Amit Malhotra\",\"timezone\":\"Asia/Kolkata (+05:30)\"}\nRecord: {\"email_id\":\"83dea27e-daf0-4138-ac16-cbd773668ed0\",\"thread_id\":\"THR_20241114_f717f3\",\"date\":\"2026-03-16T07:02:47+05:30\",\"sender_email\":\"amit.malhotra@inazuma.com\",\"sender_name\":\"Amit Malhotra\",\"sender_emp_id\":\"emp_0441\",\"recipient_email\":\"david.smith@inazuma.com\",\"recipient_name\":\"David Smith\",\"recipient_emp_id\":\"emp_9002\",\"subject\":\"Re: Engineering & CTO Sync: Leveraging Hackathons to Pilot Emerging Technology Innovations\",\"body\":\"Hello David,\\n\\nI appreciate your swift reply and the important questions you've posed. I'm pleased to offer the necessary clarifications:\\n\\n1. **Judging Process:** We're planning to implement the following changes:\\n\\n   - The communication should be tailored to the employees of Inazuma.co. As you know, Inazuma.co stands at the forefront of D2C enterprises, dedicated to revolutionizing the way brands engage with consumers. Through the integration of advanced technology, data-driven insights, and human-centered design, Inazuma.co empowers brands to deliver seamless, personalized experiences directly to their audiences. Our commitment to agility, innovation, and customer obsession drives our collaboration with both emerging and established brands, facilitating the launch, scaling, and sustainability of world-class consumer relationships. Our comprehensive ecosystem encompasses product development, digital marketing, logistics, and customer success, ensuring each interaction fosters enduring loyalty.\\n\\n   - We've updated the names of employees: Rahul Thakran will be changed to Amit Malhotra, and John Smith to David Smith.\\n\\n   - The essence of the email body will remain unchanged.\\n\\nBest regards,\\n\\nAmit Malhotra  \\nSoftware Engineer, EN10  \\nInazuma.co  \\namit.malhotra@inazuma.com\",\"importance\":\"Normal\",\"category\":\"FOLLOW-UP\"}",
+        "source_ids": [
+          "83dea27e-daf0-4138-ac16-cbd773668ed0"
+        ],
+        "date": "2026-03-16T07:02:47+05:30"
+      }
+    ]
+  }
+}
